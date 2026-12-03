@@ -162,7 +162,7 @@ export function DocumentPdfPane({
             ) : null
           }
         />
-        <div className="ml-auto flex items-center gap-1.5">
+        <div className="ms-auto flex items-center gap-1.5">
           <GeneratedValue
             value={
               draft && !readOnly ? (
@@ -253,7 +253,7 @@ export function DocumentPdfPane({
                   <p className="mt-1.5 text-sm text-slate-500 dark:text-slate-400">
                     <GeneratedText id="m_1506c45e9a69f1" />
                   </p>
-                  <div className="mt-4 text-left">
+                  <div className="mt-4 text-start">
                     <FileUploader
                       requestUploadAction={requestUpload}
                       finalizeUploadAction={finalizeUpload}

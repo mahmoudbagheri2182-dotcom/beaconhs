@@ -277,7 +277,7 @@ function ButtonList({
                 type="button"
                 onClick={() => remove(flow.id, trigger.label || 'this')}
                 disabled={pending && busyId === flow.id}
-                className="ml-auto inline-flex items-center gap-1 text-xs font-medium text-rose-600 hover:underline disabled:opacity-50 dark:text-rose-400"
+                className="ms-auto inline-flex items-center gap-1 text-xs font-medium text-rose-600 hover:underline disabled:opacity-50 dark:text-rose-400"
               >
                 <Trash2 size={12} /> <GeneratedText id="m_11773f3c3f7558" />
               </button>

@@ -139,9 +139,9 @@ export function CertificateDrawer({
             <GeneratedValue
               value={
                 pending ? (
-                  <Loader2 size={14} className="mr-1.5 animate-spin" />
+                  <Loader2 size={14} className="me-1.5 animate-spin" />
                 ) : (
-                  <Plus size={14} className="mr-1.5" />
+                  <Plus size={14} className="me-1.5" />
                 )
               }
             />

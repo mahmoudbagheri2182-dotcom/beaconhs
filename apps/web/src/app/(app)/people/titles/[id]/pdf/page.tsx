@@ -133,7 +133,7 @@ export default async function TitlePdfPage({ params }: { params: Promise<{ id: s
             ) : (
               <table className="w-full border-collapse text-xs">
                 <thead>
-                  <tr className="border-b-2 border-slate-300 text-left">
+                  <tr className="border-b-2 border-slate-300 text-start">
                     <th className="w-8 py-1">#</th>
                     <th className="py-1">
                       <GeneratedText id="m_1b00bbb667318a" />
@@ -172,7 +172,7 @@ export default async function TitlePdfPage({ params }: { params: Promise<{ id: s
         </p>
         <table className="w-full text-xs">
           <thead>
-            <tr className="border-b border-slate-300 text-left">
+            <tr className="border-b border-slate-300 text-start">
               <th className="py-1">
                 <GeneratedText id="m_1388ad844d838a" />
               </th>

@@ -152,7 +152,7 @@ export function RecordBehaviorPanel({
                   type="button"
                   onClick={() => setEditingMode(m.value)}
                   aria-pressed={active}
-                  className={`flex w-full items-start gap-2 rounded-md border px-3 py-2 text-left transition ${
+                  className={`flex w-full items-start gap-2 rounded-md border px-3 py-2 text-start transition ${
                     active
                       ? 'border-teal-300 bg-teal-50 dark:border-teal-700 dark:bg-teal-950/40'
                       : 'border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800'

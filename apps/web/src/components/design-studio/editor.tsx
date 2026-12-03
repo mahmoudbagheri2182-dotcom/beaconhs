@@ -710,7 +710,7 @@ export function LayersPanel({
               type="button"
               onClick={() => onSelect(element.id)}
               className={cn(
-                'flex w-full items-center gap-2 rounded-md border px-2.5 py-2 text-left text-sm',
+                'flex w-full items-center gap-2 rounded-md border px-2.5 py-2 text-start text-sm',
                 element.id === selectedElementId
                   ? 'border-teal-700 bg-teal-50 text-teal-900 dark:border-teal-500 dark:bg-teal-950/40 dark:text-teal-200'
                   : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800',
@@ -1271,7 +1271,7 @@ function ElementButton({
     <button
       type="button"
       onClick={onClick}
-      className="flex w-full items-center gap-2 rounded-md border border-slate-200 bg-white px-3 py-2 text-left text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+      className="flex w-full items-center gap-2 rounded-md border border-slate-200 bg-white px-3 py-2 text-start text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
     >
       <GeneratedValue value={icon} />
       <GeneratedValue value={label} />

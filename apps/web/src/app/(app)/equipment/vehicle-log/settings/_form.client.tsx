@@ -132,7 +132,7 @@ export function VehicleLogSettingsForm({
                   onClick={() => setEnabledModes(choice.value)}
                   aria-pressed={enabledModes === choice.value}
                   className={cn(
-                    'rounded-lg border p-3 text-left transition-colors',
+                    'rounded-lg border p-3 text-start transition-colors',
                     enabledModes === choice.value
                       ? 'border-teal-500 bg-teal-50/60 dark:border-teal-600 dark:bg-teal-950/30'
                       : 'border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-slate-600',

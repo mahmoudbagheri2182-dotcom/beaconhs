@@ -275,7 +275,7 @@ export function AiAssistant({
               pending ? (
                 <Loader2
                   size={14}
-                  className="ml-1 animate-spin text-slate-400 dark:text-slate-500"
+                  className="ms-1 animate-spin text-slate-400 dark:text-slate-500"
                 />
               ) : null
             }
@@ -297,7 +297,7 @@ export function AiAssistant({
                     maxLength={AI_CONVERSATION_SEARCH_MAX_CHARS}
                     onChange={(event) => setHistoryQuery(event.target.value)}
                     placeholder={tGenerated('m_03cecc785a74e2')}
-                    className="h-9 w-full rounded-md border border-slate-200 bg-white pr-8 pl-8 text-sm text-slate-900 outline-none placeholder:text-slate-400 focus:border-violet-500 focus:ring-2 focus:ring-violet-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+                    className="h-9 w-full rounded-md border border-slate-200 bg-white pr-8 ps-8 text-sm text-slate-900 outline-none placeholder:text-slate-400 focus:border-violet-500 focus:ring-2 focus:ring-violet-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
                   />
                   <GeneratedValue
                     value={
@@ -343,7 +343,7 @@ export function AiAssistant({
                           <button
                             type="button"
                             onClick={() => void loadConversation(c.id)}
-                            className="min-w-0 flex-1 truncate text-left text-slate-700 dark:text-slate-200"
+                            className="min-w-0 flex-1 truncate text-start text-slate-700 dark:text-slate-200"
                             title={tGeneratedValue(c.title)}
                           >
                             <GeneratedValue value={c.title} />
@@ -412,7 +412,7 @@ export function AiAssistant({
                                 key={s}
                                 type="button"
                                 onClick={() => send(s)}
-                                className="block w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-left text-xs text-slate-600 hover:border-violet-300 hover:bg-violet-50/40 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+                                className="block w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-start text-xs text-slate-600 hover:border-violet-300 hover:bg-violet-50/40 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
                               >
                                 <GeneratedValue value={s} />
                               </button>

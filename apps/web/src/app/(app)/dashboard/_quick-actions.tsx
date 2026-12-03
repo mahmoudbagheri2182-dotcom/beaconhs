@@ -126,7 +126,7 @@ function ActionTile({ action, index }: { action: QuickAction; index: number }) {
         <Icon size={14} />
       </span>
       <span
-        className={`min-w-0 flex-1 text-left text-[13px] leading-snug font-medium transition-colors ${t.label}`}
+        className={`min-w-0 flex-1 text-start text-[13px] leading-snug font-medium transition-colors ${t.label}`}
       >
         <GeneratedValue value={action.label} />
       </span>

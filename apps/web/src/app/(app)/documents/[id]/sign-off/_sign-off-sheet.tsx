@@ -176,7 +176,7 @@ export function SignOffSheet({
         <button
           type="button"
           onClick={() => setDetailsOpen((o) => !o)}
-          className="flex w-full items-center justify-between px-4 py-3 text-left"
+          className="flex w-full items-center justify-between px-4 py-3 text-start"
         >
           <span className="flex items-center gap-2 text-sm font-medium text-slate-800 dark:text-slate-100">
             <GeneratedValue

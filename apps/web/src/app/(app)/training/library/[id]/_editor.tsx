@@ -269,7 +269,7 @@ export function ContentItemEditor({ item, usedCount }: { item: Item; usedCount: 
           <div className="flex justify-end">
             <Button type="button" onClick={saveMeta} disabled={pending}>
               <GeneratedValue
-                value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+                value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
               />
               <GeneratedText id="m_03c77ed2bf4459" />
             </Button>
@@ -299,7 +299,7 @@ export function ContentItemEditor({ item, usedCount }: { item: Item; usedCount: 
                     }
                   >
                     <GeneratedValue
-                      value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+                      value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
                     />
                     <GeneratedText id="m_0ec54590b165cb" />
                   </Button>

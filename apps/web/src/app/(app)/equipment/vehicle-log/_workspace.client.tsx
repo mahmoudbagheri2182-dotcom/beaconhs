@@ -359,7 +359,7 @@ function TextCell({
       onChange={(e) => onValue(e.currentTarget.value)}
       onBlur={onSave}
       onKeyDown={onCellKeyDown}
-      className={mobile ? mobileCellClass : cn(desktopCellClass, 'text-left')}
+      className={mobile ? mobileCellClass : cn(desktopCellClass, 'text-start')}
     />
   )
 }
@@ -911,7 +911,7 @@ export function VehicleLogWorkspaceClient({
                         isOdometer ? (
                           <>
                             <tr>
-                              <th rowSpan={2} className="w-24 px-3 py-2 text-left font-medium">
+                              <th rowSpan={2} className="w-24 px-3 py-2 text-start font-medium">
                                 <GeneratedText id="m_0285c38761c540" />
                               </th>
                               <th
@@ -945,7 +945,7 @@ export function VehicleLogWorkspaceClient({
                         ) : (
                           <>
                             <tr>
-                              <th rowSpan={2} className="w-24 px-3 py-2 text-left font-medium">
+                              <th rowSpan={2} className="w-24 px-3 py-2 text-start font-medium">
                                 <GeneratedText id="m_0285c38761c540" />
                               </th>
                               <th
@@ -968,10 +968,10 @@ export function VehicleLogWorkspaceClient({
                               </th>
                             </tr>
                             <tr>
-                              <th className="px-2 pt-1 pb-2 text-left font-medium">
+                              <th className="px-2 pt-1 pb-2 text-start font-medium">
                                 <GeneratedText id="m_09ec32e549824e" />
                               </th>
-                              <th className="w-52 px-2 pt-1 pb-2 text-left font-medium">
+                              <th className="w-52 px-2 pt-1 pb-2 text-start font-medium">
                                 <GeneratedText id="m_1e9064554bf894" />
                               </th>
                               <th className="w-28 px-2 pt-1 pb-2 text-right font-medium">

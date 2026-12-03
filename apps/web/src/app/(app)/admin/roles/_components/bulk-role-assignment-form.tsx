@@ -156,7 +156,7 @@ export function BulkRoleAssignmentForm({
         form="bulk-role-assignment-form"
         disabled={selected.size === 0 || overLimit || !roleId}
       >
-        <UsersRound size={14} className="mr-1.5" />
+        <UsersRound size={14} className="me-1.5" />
         <GeneratedText id="m_0ae81d5803ad12" /> <GeneratedValue value={selected.size} />{' '}
         <GeneratedText id="m_1eccfcf56d888c" />
         <GeneratedValue
@@ -169,7 +169,7 @@ export function BulkRoleAssignmentForm({
   return (
     <>
       <Button type="button" variant="outline" onClick={() => setOpen(true)}>
-        <UsersRound size={14} className="mr-1.5" />
+        <UsersRound size={14} className="me-1.5" />
         <GeneratedText id="m_07cee6f64f983c" />
       </Button>
       <Drawer
@@ -284,7 +284,7 @@ export function BulkRoleAssignmentForm({
                       value={query}
                       onChange={(event) => setQuery(event.target.value)}
                       placeholder={tGenerated('m_128657fa482122')}
-                      className="pl-8"
+                      className="ps-8"
                     />
                   </div>
                 </div>

@@ -265,7 +265,7 @@ function Toolbar({
       >
         🔗
       </Btn>
-      <div className="ml-auto flex items-center gap-0.5">
+      <div className="ms-auto flex items-center gap-0.5">
         <Btn
           disabled={disabled || !state.canUndo}
           onClick={() => editor.chain().focus().undo().run()}

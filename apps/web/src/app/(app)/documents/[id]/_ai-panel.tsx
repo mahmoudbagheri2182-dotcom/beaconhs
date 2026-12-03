@@ -157,7 +157,7 @@ export function DocumentAiPanel({
         <span className="text-xs font-semibold text-slate-700 dark:text-slate-200">
           <GeneratedText id="m_1db5f39416b47d" />
         </span>
-        <div className="ml-auto flex items-center gap-0.5">
+        <div className="ms-auto flex items-center gap-0.5">
           <button
             type="button"
             onClick={startNewChat}
@@ -209,7 +209,7 @@ export function DocumentAiPanel({
               />
               <div
                 className={cn(
-                  'inline-block max-w-full rounded-lg px-3 py-2 text-left text-xs whitespace-pre-wrap',
+                  'inline-block max-w-full rounded-lg px-3 py-2 text-start text-xs whitespace-pre-wrap',
                   m.role === 'user'
                     ? 'bg-teal-600 text-white'
                     : 'bg-slate-100 text-slate-800 dark:bg-slate-800 dark:text-slate-100',

@@ -266,7 +266,7 @@ export default async function AdminUsersPage({
                 <div className="hidden overflow-x-auto rounded-lg border border-slate-200 bg-white sm:block dark:border-slate-800 dark:bg-slate-900">
                   <table className="w-full text-sm">
                     <thead>
-                      <tr className="border-b border-slate-200 bg-slate-50/60 text-left text-xs tracking-wide text-slate-500 uppercase dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-400">
+                      <tr className="border-b border-slate-200 bg-slate-50/60 text-start text-xs tracking-wide text-slate-500 uppercase dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-400">
                         <SortTh column="name" {...sortProps}>
                           <GeneratedText id="m_02b18d5c7f6f2d" />
                         </SortTh>

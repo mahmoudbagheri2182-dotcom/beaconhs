@@ -1563,7 +1563,7 @@ export default async function InspectionRecordDetailPage({
                                             <OnlineActionForm
                                               action={markSectionNa}
                                               purpose="finish"
-                                              className="ml-auto"
+                                              className="ms-auto"
                                             >
                                               <input type="hidden" name="recordId" value={id} />
                                               <input

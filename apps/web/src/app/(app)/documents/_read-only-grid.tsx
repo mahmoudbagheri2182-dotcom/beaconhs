@@ -25,7 +25,7 @@ export function ReadOnlyDocumentsGrid({ docs }: { docs: ReadOnlyDoc[] }) {
           <Link
             key={d.id}
             href={`/documents/${d.id}/read`}
-            className="group flex h-full flex-col rounded-xl border border-slate-200 bg-white p-4 text-left shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-teal-700"
+            className="group flex h-full flex-col rounded-xl border border-slate-200 bg-white p-4 text-start shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-teal-700"
           >
             <div className="mb-3 flex items-start justify-between gap-2">
               <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-teal-50 text-teal-600 dark:bg-teal-950/60 dark:text-teal-400">

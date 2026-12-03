@@ -620,7 +620,7 @@ export default async function TitleTasksPage({
                         <div className="overflow-x-auto rounded-lg border border-slate-200 dark:border-slate-800">
                           <table className="w-full text-xs">
                             <thead>
-                              <tr className="border-b border-slate-200 text-left dark:border-slate-800">
+                              <tr className="border-b border-slate-200 text-start dark:border-slate-800">
                                 <th className="sticky left-0 z-10 bg-white px-2 py-2 font-semibold text-slate-500 dark:bg-slate-900 dark:text-slate-400">
                                   <GeneratedText id="m_12e926c9216094" />
                                 </th>

@@ -101,7 +101,7 @@ export function FilterChips({
           <ChevronDown
             size={14}
             className={cn(
-              'ml-auto shrink-0 transition-transform',
+              'ms-auto shrink-0 transition-transform',
               open && 'rotate-180',
               active ? 'text-teal-500' : 'text-slate-400 dark:text-slate-500',
             )}

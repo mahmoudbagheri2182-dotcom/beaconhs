@@ -1855,7 +1855,7 @@ export default async function EquipmentDetailPage({
                             <CardHeader>
                               <CardTitle>
                                 <GeneratedValue value={'Custody history'} />
-                                <span className="ml-1 font-normal text-slate-500">
+                                <span className="ms-1 font-normal text-slate-500">
                                   ({historyTotal})
                                 </span>
                               </CardTitle>

@@ -926,7 +926,7 @@ export function StationClient(props: StationClientProps) {
                                 type="button"
                                 onMouseDown={(e) => e.preventDefault()}
                                 onClick={() => pickPerson(p)}
-                                className={`flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-left ${
+                                className={`flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-start ${
                                   dark
                                     ? 'hover:bg-slate-800'
                                     : 'hover:bg-slate-50 dark:hover:bg-slate-800'
@@ -977,7 +977,7 @@ export function StationClient(props: StationClientProps) {
                                 type="button"
                                 onMouseDown={(e) => e.preventDefault()}
                                 onClick={() => void pickEquipment(it)}
-                                className={`flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-left ${
+                                className={`flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-start ${
                                   dark
                                     ? 'hover:bg-slate-800'
                                     : 'hover:bg-slate-50 dark:hover:bg-slate-800'
@@ -1561,7 +1561,7 @@ function MobileStationResultsSheet({
                               role="option"
                               aria-selected={false}
                               onClick={() => onPickPerson(person)}
-                              className="flex h-12 w-full items-center gap-2.5 px-4 text-left text-[15px] text-slate-700 transition-colors active:bg-slate-100 dark:text-slate-200 dark:active:bg-slate-700"
+                              className="flex h-12 w-full items-center gap-2.5 px-4 text-start text-[15px] text-slate-700 transition-colors active:bg-slate-100 dark:text-slate-200 dark:active:bg-slate-700"
                             >
                               <UserRound size={17} className="shrink-0 text-teal-600" />
                               <span className="min-w-0 flex-1 truncate">
@@ -1570,7 +1570,7 @@ function MobileStationResultsSheet({
                                   value={
                                     [person.jobTitle, person.employeeNo].filter(Boolean).length >
                                     0 ? (
-                                      <span className="ml-1.5 text-xs text-slate-400 dark:text-slate-500">
+                                      <span className="ms-1.5 text-xs text-slate-400 dark:text-slate-500">
                                         <GeneratedValue
                                           value={[person.jobTitle, person.employeeNo]
                                             .filter(Boolean)
@@ -1609,7 +1609,7 @@ function MobileStationResultsSheet({
                               role="option"
                               aria-selected={false}
                               onClick={() => onPickEquipment(item)}
-                              className="flex h-12 w-full items-center gap-2.5 px-4 text-left text-[15px] text-slate-700 transition-colors active:bg-slate-100 dark:text-slate-200 dark:active:bg-slate-700"
+                              className="flex h-12 w-full items-center gap-2.5 px-4 text-start text-[15px] text-slate-700 transition-colors active:bg-slate-100 dark:text-slate-200 dark:active:bg-slate-700"
                             >
                               <PackageCheck
                                 size={17}
@@ -1621,7 +1621,7 @@ function MobileStationResultsSheet({
                                 </span>
                                 <GeneratedValue value={' '} />
                                 <GeneratedValue value={item.name} />
-                                <span className="ml-1.5 text-xs text-slate-400 dark:text-slate-500">
+                                <span className="ms-1.5 text-xs text-slate-400 dark:text-slate-500">
                                   <GeneratedValue
                                     value={item.typeName ?? <GeneratedText id="m_17f17df74f7e69" />}
                                   />

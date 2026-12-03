@@ -89,7 +89,7 @@ export function CategoryParentPicker({
             aria-expanded={open}
             aria-label={tGeneratedValue(ariaLabel)}
             onClick={() => setOpen((value) => !value)}
-            className="flex h-9 w-full min-w-40 items-center justify-between gap-2 rounded-md border border-slate-200 bg-white px-3 text-left text-sm text-slate-800 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+            className="flex h-9 w-full min-w-40 items-center justify-between gap-2 rounded-md border border-slate-200 bg-white px-3 text-start text-sm text-slate-800 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
           >
             <span className={cn('truncate', !selected && 'text-slate-500 dark:text-slate-400')}>
               <GeneratedValue value={selected?.name ?? <GeneratedText id="m_11b75c428eea23" />} />
@@ -109,7 +109,7 @@ export function CategoryParentPicker({
             onChange={(event) => setQuery(event.target.value)}
             placeholder={tGenerated('m_036733dd6a8590')}
             aria-label={tGenerated('m_13c4235756f043')}
-            className="h-9 pr-8 pl-8"
+            className="h-9 pr-8 ps-8"
             autoFocus
           />
           <GeneratedValue
@@ -133,7 +133,7 @@ export function CategoryParentPicker({
             role="option"
             aria-selected={!selected}
             onClick={() => choose(null)}
-            className="flex w-full items-center gap-2 rounded px-2 py-2 text-left text-sm hover:bg-slate-50 dark:hover:bg-slate-800"
+            className="flex w-full items-center gap-2 rounded px-2 py-2 text-start text-sm hover:bg-slate-50 dark:hover:bg-slate-800"
           >
             <Check size={14} className={cn(selected && 'text-transparent')} />
             <GeneratedText id="m_11b75c428eea23" />
@@ -146,7 +146,7 @@ export function CategoryParentPicker({
                 role="option"
                 aria-selected={selected?.id === option.id}
                 onClick={() => choose(option)}
-                className="flex w-full items-center gap-2 rounded px-2 py-2 text-left text-sm hover:bg-slate-50 dark:hover:bg-slate-800"
+                className="flex w-full items-center gap-2 rounded px-2 py-2 text-start text-sm hover:bg-slate-50 dark:hover:bg-slate-800"
               >
                 <Check size={14} className={cn(selected?.id !== option.id && 'text-transparent')} />
                 <span className="truncate">

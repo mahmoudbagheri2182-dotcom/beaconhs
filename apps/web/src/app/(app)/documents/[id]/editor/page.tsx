@@ -124,7 +124,7 @@ export default async function DocumentEditorPage({
             />
           </p>
         </div>
-        <div className="ml-auto flex items-center gap-1.5">
+        <div className="ms-auto flex items-center gap-1.5">
           <GeneratedValue
             value={
               data.viewingVersion ? (

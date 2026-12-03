@@ -191,7 +191,7 @@ export function QuickActionsEditor({
           </Button>
           <Button type="button" onClick={handleSave} disabled={saving}>
             <GeneratedValue
-              value={saving ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={saving ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedText id="m_1ab9025ed1067c" />
           </Button>
@@ -292,7 +292,7 @@ function ListView({
                 <button
                   type="button"
                   onClick={() => onEdit(a.id)}
-                  className="flex min-w-0 flex-1 items-center gap-2.5 text-left"
+                  className="flex min-w-0 flex-1 items-center gap-2.5 text-start"
                 >
                   <span
                     className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${t.chip}`}
@@ -451,7 +451,7 @@ function PickerView({
                 disabled={!customLabel.trim() || !customHref.trim()}
                 className="w-full"
               >
-                <Plus size={14} className="mr-1.5" />
+                <Plus size={14} className="me-1.5" />
                 <GeneratedText id="m_0237a25f53c35e" />
               </Button>
             </div>
@@ -492,7 +492,7 @@ function PickerView({
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
                   placeholder={tGenerated('m_0c0f4b8e077d91')}
-                  className="pl-8"
+                  className="ps-8"
                 />
               </div>
 
@@ -518,7 +518,7 @@ function PickerView({
                               <button
                                 type="button"
                                 onClick={() => onAddOption(o)}
-                                className="flex w-full items-center gap-2.5 rounded-lg border border-transparent px-2 py-1.5 text-left transition hover:border-teal-200 hover:bg-teal-50/50 dark:hover:border-teal-800/60 dark:hover:bg-teal-950/30"
+                                className="flex w-full items-center gap-2.5 rounded-lg border border-transparent px-2 py-1.5 text-start transition hover:border-teal-200 hover:bg-teal-50/50 dark:hover:border-teal-800/60 dark:hover:bg-teal-950/30"
                               >
                                 <span
                                   className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${t.chip}`}

@@ -146,7 +146,7 @@ export function BuilderSurfaceHeader({
       <GeneratedValue
         value={
           actions ? (
-            <div className="ml-auto flex flex-wrap items-center gap-1.5">
+            <div className="ms-auto flex flex-wrap items-center gap-1.5">
               <GeneratedValue value={actions} />
             </div>
           ) : null

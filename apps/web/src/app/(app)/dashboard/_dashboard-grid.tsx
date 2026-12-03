@@ -634,7 +634,7 @@ function WidgetPalette({
                           type="button"
                           onClick={() => onAdd(w)}
                           disabled={present}
-                          className={`flex w-full items-start justify-between gap-2 rounded-lg border border-transparent px-2 py-1.5 text-left transition ${
+                          className={`flex w-full items-start justify-between gap-2 rounded-lg border border-transparent px-2 py-1.5 text-start transition ${
                             present
                               ? 'cursor-not-allowed bg-slate-50 text-slate-400 dark:bg-slate-900 dark:text-slate-500'
                               : 'hover:border-teal-200 hover:bg-teal-50/50 dark:hover:border-teal-800/60 dark:hover:bg-teal-950/40'
@@ -686,7 +686,7 @@ function WidgetPalette({
                             type="button"
                             onClick={() => onAddCard(c)}
                             disabled={present}
-                            className={`flex w-full items-start justify-between gap-2 rounded-lg border border-transparent px-2 py-1.5 text-left transition ${
+                            className={`flex w-full items-start justify-between gap-2 rounded-lg border border-transparent px-2 py-1.5 text-start transition ${
                               present
                                 ? 'cursor-not-allowed bg-slate-50 text-slate-400 dark:bg-slate-900 dark:text-slate-500'
                                 : 'hover:border-teal-200 hover:bg-teal-50/50 dark:hover:border-teal-800/60 dark:hover:bg-teal-950/40'

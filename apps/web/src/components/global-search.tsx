@@ -332,7 +332,7 @@ export function GlobalSearch() {
                                     <span>
                                       <GeneratedValue value={meta.label} />
                                     </span>
-                                    <span className="ml-auto text-slate-400 dark:text-slate-500">
+                                    <span className="ms-auto text-slate-400 dark:text-slate-500">
                                       <GeneratedValue value={group.total} />
                                     </span>
                                   </div>
@@ -415,7 +415,7 @@ export function GlobalSearch() {
                                                   {meta.label.toLowerCase()}{' '}
                                                   <GeneratedText id="m_1f593f83f8d749" />
                                                   {value}”
-                                                  <span className="ml-1 text-slate-400 dark:text-slate-500">
+                                                  <span className="ms-1 text-slate-400 dark:text-slate-500">
                                                     ({group.total})
                                                   </span>
                                                 </span>

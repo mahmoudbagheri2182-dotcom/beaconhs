@@ -433,7 +433,7 @@ export function DbMapper({
                             type="button"
                             variant="ghost"
                             size="sm"
-                            className="ml-auto text-red-600 hover:bg-red-50 hover:text-red-700"
+                            className="ms-auto text-red-600 hover:bg-red-50 hover:text-red-700"
                             onClick={() => removeMapping(entity, m.localId)}
                           >
                             <Trash2 size={14} /> <GeneratedText id="m_1a9d8d971b1edb" />

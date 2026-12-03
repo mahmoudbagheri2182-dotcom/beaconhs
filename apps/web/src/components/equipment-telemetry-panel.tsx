@@ -201,7 +201,7 @@ export async function EquipmentTelemetryPanel({
                     value={activeView === 'history' ? 'GPS history' : 'Tracker details'}
                   />
                   {activeView === 'history' ? (
-                    <span className="ml-1 font-normal text-slate-500">({data.total})</span>
+                    <span className="ms-1 font-normal text-slate-500">({data.total})</span>
                   ) : null}
                 </CardTitle>
                 <p className="mt-1 text-sm text-slate-500">
@@ -245,7 +245,7 @@ export async function EquipmentTelemetryPanel({
                   ]}
                 />
                 <div className="overflow-x-auto">
-                  <table className="w-full text-left text-sm">
+                  <table className="w-full text-start text-sm">
                     <thead>
                       <tr className="border-b border-slate-200 dark:border-slate-700">
                         <th className="p-2">

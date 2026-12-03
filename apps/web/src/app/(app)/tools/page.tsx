@@ -117,7 +117,7 @@ export default async function ToolsLandingPage() {
                           <GeneratedValue
                             value={
                               t.custom ? (
-                                <Badge variant="secondary" className="ml-1">
+                                <Badge variant="secondary" className="ms-1">
                                   <GeneratedText id="m_1721ac81d2a5c0" />
                                 </Badge>
                               ) : null

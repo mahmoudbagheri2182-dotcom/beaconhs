@@ -128,7 +128,7 @@ export function SidebarTree({
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder={tGenerated('m_0cec466d6457e1')}
-            className="h-8 w-full rounded-md border border-slate-300 bg-white pr-7 pl-8 text-sm transition-shadow outline-none placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/30 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:placeholder:text-slate-500"
+            className="h-8 w-full rounded-md border border-slate-300 bg-white pr-7 ps-8 text-sm transition-shadow outline-none placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/30 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:placeholder:text-slate-500"
           />
           <GeneratedValue
             value={
@@ -354,7 +354,7 @@ function TreeRow({
         onClick={() => onSelect(node.entryId!)}
         style={{ paddingLeft: pad }}
         className={cn(
-          'group flex w-full items-center gap-2 rounded-md py-1 pr-2 text-left text-sm transition-colors',
+          'group flex w-full items-center gap-2 rounded-md py-1 pr-2 text-start text-sm transition-colors',
           selected
             ? 'bg-teal-50 text-teal-900 dark:bg-teal-500/15 dark:text-teal-200'
             : 'text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800',
@@ -381,7 +381,7 @@ function TreeRow({
         type="button"
         onClick={() => onToggle(node.key)}
         style={{ paddingLeft: pad }}
-        className="flex w-full items-center gap-1.5 rounded-md py-1 pr-2 text-left text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+        className="flex w-full items-center gap-1.5 rounded-md py-1 pr-2 text-start text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
       >
         <ChevronRight
           size={14}
@@ -393,7 +393,7 @@ function TreeRow({
         <span className="truncate">
           <GeneratedValue value={node.label} />
         </span>
-        <span className="ml-auto shrink-0 text-[11px] text-slate-400 tabular-nums dark:text-slate-500">
+        <span className="ms-auto shrink-0 text-[11px] text-slate-400 tabular-nums dark:text-slate-500">
           <GeneratedValue value={node.count} />
           <GeneratedValue value={countsPartial ? '+' : ''} />
         </span>

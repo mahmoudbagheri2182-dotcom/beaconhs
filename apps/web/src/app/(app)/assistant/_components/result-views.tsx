@@ -164,7 +164,7 @@ function RecordLinkTable({
                   <th
                     key={c.key}
                     className={cn(
-                      'px-3 py-2 text-left text-[11px] font-semibold tracking-wide whitespace-nowrap text-slate-400 uppercase dark:text-slate-500',
+                      'px-3 py-2 text-start text-[11px] font-semibold tracking-wide whitespace-nowrap text-slate-400 uppercase dark:text-slate-500',
                       c.className,
                     )}
                   >
@@ -319,7 +319,7 @@ function DocumentResultList({
               <DocOpenArea
                 reader={reader}
                 docRef={{ id: d.id, title: d.title, key: d.key, status: d.status }}
-                className="flex min-w-0 flex-1 items-start gap-3 py-2.5 pl-1.5 text-left"
+                className="flex min-w-0 flex-1 items-start gap-3 py-2.5 pl-1.5 text-start"
               >
                 <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-slate-100 text-slate-500 group-hover:bg-teal-100 group-hover:text-teal-700 dark:bg-slate-800 dark:text-slate-400 dark:group-hover:bg-teal-950/50 dark:group-hover:text-teal-300">
                   <FileText className="h-4 w-4" />

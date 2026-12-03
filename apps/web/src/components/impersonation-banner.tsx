@@ -49,7 +49,7 @@ export function ImpersonationBanner({
           <GeneratedText id="m_0be9305a14b76a" /> <GeneratedValue value={actorName} />
         </span>
       </span>
-      <span className="ml-auto flex shrink-0 items-center gap-3">
+      <span className="ms-auto flex shrink-0 items-center gap-3">
         <GeneratedValue
           value={
             countdown ? (

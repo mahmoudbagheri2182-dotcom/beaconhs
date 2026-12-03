@@ -129,7 +129,7 @@ export function PivotTable({
             <tr>
               <th
                 scope="col"
-                className="sticky top-0 left-0 z-20 border-b border-slate-200 bg-slate-50 px-3 py-2 text-left font-semibold text-slate-700 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200"
+                className="sticky top-0 left-0 z-20 border-b border-slate-200 bg-slate-50 px-3 py-2 text-start font-semibold text-slate-700 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200"
               >
                 <GeneratedValue value={rowLabel} />
               </th>
@@ -138,7 +138,7 @@ export function PivotTable({
                   key={index}
                   scope="col"
                   title={translate(column)}
-                  className="sticky top-0 z-10 border-b border-l border-slate-200 bg-slate-50 px-2 py-2 text-left font-medium text-slate-700 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200"
+                  className="sticky top-0 z-10 border-b border-l border-slate-200 bg-slate-50 px-2 py-2 text-start font-medium text-slate-700 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200"
                 >
                   <span className="block truncate">
                     <GeneratedValue value={column} />
@@ -153,7 +153,7 @@ export function PivotTable({
                 <th
                   scope="row"
                   title={translate(row.label)}
-                  className="sticky left-0 z-10 truncate border-b border-slate-100 bg-white px-3 py-2 text-left font-normal text-slate-800 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
+                  className="sticky left-0 z-10 truncate border-b border-slate-100 bg-white px-3 py-2 text-start font-normal text-slate-800 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
                 >
                   <GeneratedValue value={row.label} />
                 </th>

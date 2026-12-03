@@ -67,7 +67,7 @@ export function RecordsSkeleton({
             <tr>
               <GeneratedValue
                 value={Array.from({ length: cols }).map((_, i) => (
-                  <th key={`h-${i}`} className="h-10 px-3 text-left align-middle">
+                  <th key={`h-${i}`} className="h-10 px-3 text-start align-middle">
                     <Skeleton className="h-3 w-16" />
                   </th>
                 ))}

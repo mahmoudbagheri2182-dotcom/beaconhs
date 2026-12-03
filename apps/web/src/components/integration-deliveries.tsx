@@ -134,7 +134,7 @@ export async function AutomationDeliveries({
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
-                <tr className="border-b border-slate-200 text-left text-xs text-slate-500 dark:border-slate-700 dark:text-slate-400">
+                <tr className="border-b border-slate-200 text-start text-xs text-slate-500 dark:border-slate-700 dark:text-slate-400">
                   <th className="py-2 pr-3 font-medium">
                     <GeneratedValue value={t('Record')} />
                   </th>
@@ -312,7 +312,7 @@ export async function SubjectDeliveries({
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
-                <tr className="border-b border-slate-200 text-left text-xs text-slate-500 dark:border-slate-700 dark:text-slate-400">
+                <tr className="border-b border-slate-200 text-start text-xs text-slate-500 dark:border-slate-700 dark:text-slate-400">
                   <th className="py-2 pr-3 font-medium">
                     <GeneratedValue value={t('Integration')} />
                   </th>
@@ -444,7 +444,7 @@ export async function SubjectDeliveryWarnings({
               ) : null}
             </span>
             {canResend && d.status !== 'delivered' ? (
-              <span className="ml-auto">
+              <span className="ms-auto">
                 <ResendForm delivery={d} classId={classId} label={t('Re-send')} />
               </span>
             ) : null}

@@ -114,7 +114,7 @@ export default async function EquipmentLocationPage({
               />
             </div>
             <TabNav
-              className="ml-auto shrink-0 pb-0 sm:pb-0"
+              className="ms-auto shrink-0 pb-0 sm:pb-0"
               variant="pills"
               basePath="/equipment/map"
               currentParams={sp}
@@ -175,7 +175,7 @@ export default async function EquipmentLocationPage({
           </CardHeader>
           <CardContent>
             <div className="overflow-x-auto">
-              <table className="w-full text-left text-sm">
+              <table className="w-full text-start text-sm">
                 <thead>
                   <tr className="border-b border-slate-200 text-xs text-slate-500 dark:border-slate-700">
                     <th className="p-3">

@@ -95,7 +95,7 @@ export function DataTable({
                       onClick={() => toggleSort(c.key)}
                       className={cn(
                         'sticky top-0 z-10 cursor-pointer border-b border-slate-200 bg-slate-50 px-3 py-2 font-semibold text-slate-600 select-none hover:text-slate-900 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-300 dark:hover:text-slate-100',
-                        c.role === 'measure' ? 'text-right' : 'text-left',
+                        c.role === 'measure' ? 'text-right' : 'text-start',
                       )}
                     >
                       <span

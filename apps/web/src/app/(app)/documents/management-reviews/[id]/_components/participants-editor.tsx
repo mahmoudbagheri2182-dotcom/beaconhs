@@ -80,7 +80,7 @@ export function ParticipantsEditor({
                         <button
                           type="button"
                           onClick={() => remove(id)}
-                          className="ml-1 rounded p-0.5 hover:bg-slate-200"
+                          className="ms-1 rounded p-0.5 hover:bg-slate-200"
                           aria-label={tGenerated('m_1a9d8d971b1edb')}
                         >
                           <Trash2 size={10} className="text-red-500" />

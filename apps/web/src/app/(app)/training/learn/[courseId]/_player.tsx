@@ -195,7 +195,7 @@ export function CoursePlayer({
                           <button
                             type="button"
                             onClick={() => setCurrentId(l.id)}
-                            className={`flex w-full items-center gap-2 rounded-md px-2 py-1.5 text-left text-sm ${
+                            className={`flex w-full items-center gap-2 rounded-md px-2 py-1.5 text-start text-sm ${
                               active
                                 ? 'bg-teal-50 text-teal-800 dark:bg-teal-950/50 dark:text-teal-200'
                                 : 'text-slate-700 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-900'
@@ -539,7 +539,7 @@ export function CoursePlayer({
                               <GeneratedValue
                                 value={
                                   pending ? (
-                                    <Loader2 size={14} className="mr-1.5 animate-spin" />
+                                    <Loader2 size={14} className="me-1.5 animate-spin" />
                                   ) : null
                                 }
                               />
@@ -563,7 +563,7 @@ export function CoursePlayer({
                             <GeneratedValue
                               value={
                                 pending ? (
-                                  <Loader2 size={14} className="mr-1.5 animate-spin" />
+                                  <Loader2 size={14} className="me-1.5 animate-spin" />
                                 ) : null
                               }
                             />
@@ -578,7 +578,7 @@ export function CoursePlayer({
                             <GeneratedValue
                               value={
                                 pending ? (
-                                  <Loader2 size={14} className="mr-1.5 animate-spin" />
+                                  <Loader2 size={14} className="me-1.5 animate-spin" />
                                 ) : null
                               }
                             />
@@ -743,7 +743,7 @@ export function OnlineCoursePlayer({
         <div className="flex items-center justify-end gap-2 border-t border-slate-100 pt-4 dark:border-slate-800">
           <Button type="button" onClick={finish} disabled={pending}>
             <GeneratedValue
-              value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedText id="m_1c869ece5a0ab2" />
           </Button>
@@ -816,7 +816,7 @@ export function EnrollGate({
           disabled={pending}
         >
           <GeneratedValue
-            value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+            value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
           />
           <GeneratedValue
             value={

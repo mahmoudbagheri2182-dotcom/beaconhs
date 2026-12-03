@@ -173,7 +173,7 @@ export default async function ExportHubPage({
                 canReadAudit ? (
                   <Button asChild variant="outline">
                     <Link href="/admin/audit">
-                      <ShieldCheck size={14} className="mr-1.5" />
+                      <ShieldCheck size={14} className="me-1.5" />
                       <GeneratedText id="m_19635ea35a756a" />
                     </Link>
                   </Button>

@@ -809,7 +809,7 @@ export default async function TrainingClassPage({
                                     <div className="overflow-x-auto rounded-md border border-slate-200 dark:border-slate-800">
                                       <table className="w-full min-w-[860px] text-sm">
                                         <thead className="bg-slate-50 dark:bg-slate-800">
-                                          <tr className="text-left text-xs tracking-wide text-slate-500 uppercase dark:text-slate-400">
+                                          <tr className="text-start text-xs tracking-wide text-slate-500 uppercase dark:text-slate-400">
                                             <th className="px-3 py-2">
                                               <GeneratedText id="m_12e926c9216094" />
                                             </th>

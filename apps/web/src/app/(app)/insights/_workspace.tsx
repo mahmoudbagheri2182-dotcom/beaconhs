@@ -416,7 +416,7 @@ export function InsightsWorkspace({
                   aria-label={tGenerated('m_02326563903b72')}
                   className="h-8 min-w-0 flex-1 rounded-md border border-slate-300 px-2.5 text-sm font-medium outline-none focus:border-teal-500 focus:ring-2 focus:ring-teal-500/25 sm:max-w-xs dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
                 />
-                <div className="ml-auto flex flex-wrap items-center justify-end gap-2">
+                <div className="ms-auto flex flex-wrap items-center justify-end gap-2">
                   <Button
                     type="button"
                     variant="ghost"
@@ -508,7 +508,7 @@ export function InsightsWorkspace({
                     ) : null
                   }
                 />
-                <div className="ml-auto">
+                <div className="ms-auto">
                   <Button
                     type="button"
                     variant="ghost"
@@ -558,7 +558,7 @@ export function InsightsWorkspace({
                     <GeneratedText id="m_156369ced94580" />
                   </p>
                   <Button type="button" onClick={addDashboard}>
-                    <Plus size={15} className="mr-1.5" /> <GeneratedText id="m_0513f1447bbab2" />
+                    <Plus size={15} className="me-1.5" /> <GeneratedText id="m_0513f1447bbab2" />
                   </Button>
                 </div>
               </div>

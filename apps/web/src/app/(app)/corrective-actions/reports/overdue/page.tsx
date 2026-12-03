@@ -268,7 +268,7 @@ export default async function OverdueReport({
             <div className="overflow-x-auto rounded-lg border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
               <table className="w-full text-sm">
                 <thead>
-                  <tr className="border-b border-slate-100 text-left text-xs tracking-wide text-slate-500 uppercase dark:border-slate-800 dark:text-slate-400">
+                  <tr className="border-b border-slate-100 text-start text-xs tracking-wide text-slate-500 uppercase dark:border-slate-800 dark:text-slate-400">
                     <SortTh
                       basePath={BASE}
                       currentParams={sp}

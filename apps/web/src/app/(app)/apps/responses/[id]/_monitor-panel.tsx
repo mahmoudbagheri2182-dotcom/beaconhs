@@ -166,7 +166,7 @@ export function MonitorPanel({
                         <GeneratedValue
                           value={
                             pending ? (
-                              <Loader2 size={16} className="mr-1.5 animate-spin" />
+                              <Loader2 size={16} className="me-1.5 animate-spin" />
                             ) : (
                               <Check size={16} />
                             )

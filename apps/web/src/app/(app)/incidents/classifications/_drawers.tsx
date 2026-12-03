@@ -230,7 +230,7 @@ function ClassificationForm({
         </Button>
         <Button type="submit" disabled={pending}>
           <GeneratedValue
-            value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+            value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
           />
           <GeneratedValue
             value={

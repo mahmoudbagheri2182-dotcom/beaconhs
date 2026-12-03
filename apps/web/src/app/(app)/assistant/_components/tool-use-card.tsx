@@ -103,7 +103,7 @@ export function ToolUseCard({
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        className="flex w-full items-center gap-2.5 px-3 py-2 text-left transition-colors hover:bg-slate-100/70 dark:hover:bg-slate-800/50"
+        className="flex w-full items-center gap-2.5 px-3 py-2 text-start transition-colors hover:bg-slate-100/70 dark:hover:bg-slate-800/50"
       >
         <span
           className={cn(

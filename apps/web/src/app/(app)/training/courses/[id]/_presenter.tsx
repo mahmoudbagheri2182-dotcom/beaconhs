@@ -176,7 +176,7 @@ export function CoursePresenter({
           type="button"
           onClick={onClose}
           aria-label={tGenerated('m_17dd65e7a1d131')}
-          className="ml-auto grid h-9 w-9 place-items-center rounded-full bg-white/10 hover:bg-white/20"
+          className="ms-auto grid h-9 w-9 place-items-center rounded-full bg-white/10 hover:bg-white/20"
         >
           <X size={17} />
         </button>
@@ -319,7 +319,7 @@ function Stage({
             html ? (
               <SanitizedRichContent
                 html={html}
-                className="lesson-prose mt-5 text-left"
+                className="lesson-prose mt-5 text-start"
                 allowApplicationImages
               />
             ) : null
@@ -328,7 +328,7 @@ function Stage({
         <GeneratedValue
           value={
             eff.lesson.practicalCriteria.length > 0 ? (
-              <div className="mt-6 rounded-lg border border-slate-200 bg-slate-50 p-4 text-left dark:border-slate-700 dark:bg-slate-800/50">
+              <div className="mt-6 rounded-lg border border-slate-200 bg-slate-50 p-4 text-start dark:border-slate-700 dark:bg-slate-800/50">
                 <p className="mb-2 text-xs font-semibold tracking-wide text-slate-500 uppercase dark:text-slate-400">
                   <GeneratedText id="m_107a25fa286a36" />
                   <GeneratedValue value={eff.lesson.practicalCriteria.length} />)
@@ -570,7 +570,7 @@ function QuizGuide({
       <GeneratedValue
         value={
           questions.length > 0 ? (
-            <div className="mt-6 text-left">
+            <div className="mt-6 text-start">
               <button
                 type="button"
                 onClick={() => setRevealed((v) => !v)}

@@ -190,7 +190,7 @@ export function ExportSourcesTable({
                           href={entity.csvHref}
                           onClick={(event) => event.stopPropagation()}
                         >
-                          <Download size={14} className="mr-1.5" />
+                          <Download size={14} className="me-1.5" />
                           <GeneratedText id="m_13bc18467bfb44" />
                         </DownloadLink>
                       </Button>

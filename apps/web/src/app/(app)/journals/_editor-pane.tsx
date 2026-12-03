@@ -223,7 +223,7 @@ function EntryEditor({
           type="button"
           onClick={onBrowse}
           aria-label={tGenerated('m_1f9e7f2245df92')}
-          className="-ml-1 grid h-9 w-9 shrink-0 place-items-center rounded-md text-slate-500 hover:bg-slate-100 lg:hidden dark:text-slate-400 dark:hover:bg-slate-800"
+          className="-ms-1 grid h-9 w-9 shrink-0 place-items-center rounded-md text-slate-500 hover:bg-slate-100 lg:hidden dark:text-slate-400 dark:hover:bg-slate-800"
         >
           <NotebookPen size={18} />
         </button>
@@ -259,7 +259,7 @@ function EntryEditor({
           </div>
         </div>
 
-        <div className="ml-auto flex shrink-0 items-center gap-1.5">
+        <div className="ms-auto flex shrink-0 items-center gap-1.5">
           {entry.status === 'submitted' && entry.canEdit ? (
             <button
               type="button"
@@ -297,21 +297,21 @@ function EntryEditor({
                       target="_blank"
                       rel="noreferrer"
                       onClick={() => setMenuOpen(false)}
-                      className="flex w-full items-center gap-2 px-3 py-1.5 text-left text-sm text-slate-700 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-700/60"
+                      className="flex w-full items-center gap-2 px-3 py-1.5 text-start text-sm text-slate-700 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-700/60"
                     >
                       <FileText size={14} /> <GeneratedText id="m_1a2b2ed6729166" />
                     </DownloadLink>
                     <button
                       type="button"
                       onClick={emailRecap}
-                      className="flex w-full items-center gap-2 px-3 py-1.5 text-left text-sm text-slate-700 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-700/60"
+                      className="flex w-full items-center gap-2 px-3 py-1.5 text-start text-sm text-slate-700 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-700/60"
                     >
                       <Mail size={14} /> <GeneratedText id="m_0821ba1fc57ddc" />
                     </button>
                     <button
                       type="button"
                       onClick={del}
-                      className="flex w-full items-center gap-2 px-3 py-1.5 text-left text-sm text-red-600 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-500/15"
+                      className="flex w-full items-center gap-2 px-3 py-1.5 text-start text-sm text-red-600 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-500/15"
                     >
                       <Trash2 size={14} /> <GeneratedText id="m_09e43e4c97a243" />
                     </button>

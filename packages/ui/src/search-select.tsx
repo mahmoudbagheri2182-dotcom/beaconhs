@@ -333,7 +333,7 @@ export function SearchSelect({
                 onMouseEnter={() => !o.disabled && setHighlight(i)}
                 onClick={() => !o.disabled && choose(o.value)}
                 className={cn(
-                  'flex h-12 w-full items-center gap-2.5 px-4 text-left text-[15px] transition-colors lg:h-9 lg:px-3 lg:text-sm',
+                  'flex h-12 w-full items-center gap-2.5 px-4 text-start text-[15px] transition-colors lg:h-9 lg:px-3 lg:text-sm',
                   o.disabled
                     ? 'cursor-not-allowed text-slate-300 dark:text-slate-600'
                     : i === highlight
@@ -348,7 +348,7 @@ export function SearchSelect({
                 <span className="min-w-0 flex-1 truncate">
                   {o.label}
                   {o.hint ? (
-                    <span className="ml-1.5 text-xs text-slate-400 dark:text-slate-500">
+                    <span className="ms-1.5 text-xs text-slate-400 dark:text-slate-500">
                       {o.hint}
                     </span>
                   ) : null}
@@ -414,7 +414,7 @@ export function SearchSelect({
         aria-expanded={open}
         aria-invalid={invalid || undefined}
         className={cn(
-          'flex h-10 w-full items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 text-left text-sm shadow-sm transition dark:border-slate-700 dark:bg-slate-900',
+          'flex h-10 w-full items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 text-start text-sm shadow-sm transition dark:border-slate-700 dark:bg-slate-900',
           'focus:border-teal-500 focus:ring-2 focus:ring-teal-500/25 focus:outline-none',
           disabled && 'cursor-not-allowed bg-slate-50 opacity-70 dark:bg-slate-800',
           open && 'border-teal-500 ring-2 ring-teal-500/25',

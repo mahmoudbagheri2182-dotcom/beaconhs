@@ -781,7 +781,7 @@ export function CourseWorkspace({
                   <span className="text-xs text-slate-400 dark:text-slate-500">
                     <GeneratedText id="m_0aacefe9bcfe52" />
                   </span>
-                  <div className="ml-auto">
+                  <div className="ms-auto">
                     <Button
                       type="button"
                       variant="outline"
@@ -948,7 +948,7 @@ function BuildPalette({ onAdd }: { onAdd: (kind: LessonKind) => void }) {
             }}
             onClick={() => onAdd(el.kind)}
             title={tGenerated('m_14beedced86c4c')}
-            className="flex w-full cursor-grab items-start gap-2.5 rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-left transition-colors hover:border-teal-400 hover:bg-teal-50/50 active:cursor-grabbing dark:border-slate-800 dark:bg-slate-950 dark:hover:border-teal-700 dark:hover:bg-teal-950/30"
+            className="flex w-full cursor-grab items-start gap-2.5 rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-start transition-colors hover:border-teal-400 hover:bg-teal-50/50 active:cursor-grabbing dark:border-slate-800 dark:bg-slate-950 dark:hover:border-teal-700 dark:hover:bg-teal-950/30"
           >
             <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-md bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
               <GeneratedValue value={el.icon} />
@@ -1291,7 +1291,7 @@ function OverviewPanel({
       </div>
       <Button type="submit" disabled={pending} className="w-full">
         <GeneratedValue
-          value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+          value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
         />
         <GeneratedText id="m_0bdcc953ae29cd" />
       </Button>
@@ -1783,7 +1783,7 @@ function ModuleCard({
                   <button
                     type="button"
                     onClick={() => setRenaming(true)}
-                    className="group flex min-w-0 flex-1 items-center gap-1.5 text-left"
+                    className="group flex min-w-0 flex-1 items-center gap-1.5 text-start"
                   >
                     <span className="truncate text-sm font-bold text-slate-800 dark:text-slate-100">
                       <GeneratedValue value={mod.title} />
@@ -1899,7 +1899,7 @@ function LessonCard({ lesson, onOpen }: { lesson: LessonLite; onOpen: () => void
         <span className="grid h-6 w-6 shrink-0 place-items-center rounded bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-300">
           <GeneratedValue value={meta.icon} />
         </span>
-        <button type="button" onClick={onOpen} className="min-w-0 flex-1 text-left">
+        <button type="button" onClick={onOpen} className="min-w-0 flex-1 text-start">
           <span className="block truncate text-sm font-medium text-slate-800 dark:text-slate-100">
             <GeneratedValue value={lesson.title} />
           </span>

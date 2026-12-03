@@ -194,7 +194,7 @@ export function ListCard({
               <button
                 type="button"
                 onClick={onClick}
-                className="flex min-w-0 flex-1 gap-3 text-left active:opacity-70"
+                className="flex min-w-0 flex-1 gap-3 text-start active:opacity-70"
               >
                 <GeneratedValue value={content} />
               </button>
@@ -222,7 +222,7 @@ export function ListCard({
             <button
               type="button"
               onClick={onClick}
-              className={cn(shell, 'w-full text-left active:bg-slate-50 dark:active:bg-slate-800')}
+              className={cn(shell, 'w-full text-start active:bg-slate-50 dark:active:bg-slate-800')}
             >
               <GeneratedValue value={content} />
             </button>

@@ -335,7 +335,7 @@ export function LessonSurface({
           className="h-8 max-w-md flex-1 border-transparent font-semibold hover:border-slate-200 dark:hover:border-slate-700"
         />
         <SaveBadge snapshot={saveSnapshot} onRetry={() => void retrySave()} />
-        <div className="ml-auto flex items-center gap-1.5">
+        <div className="ms-auto flex items-center gap-1.5">
           <Button
             type="button"
             variant={settingsOpen ? 'default' : 'outline'}

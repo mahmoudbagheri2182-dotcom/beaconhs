@@ -158,7 +158,7 @@ export function CrewSearch({
                 >
                   <button
                     type="button"
-                    className={`flex min-h-11 w-full items-center gap-3 px-3 py-2 text-left text-sm hover:bg-slate-50 dark:hover:bg-slate-800 ${index === highlight ? 'bg-slate-50 dark:bg-slate-800' : ''}`}
+                    className={`flex min-h-11 w-full items-center gap-3 px-3 py-2 text-start text-sm hover:bg-slate-50 dark:hover:bg-slate-800 ${index === highlight ? 'bg-slate-50 dark:bg-slate-800' : ''}`}
                     onMouseDown={(e) => e.preventDefault()}
                     onPointerDown={(e) => e.preventDefault()}
                     onClick={() => choose(option)}

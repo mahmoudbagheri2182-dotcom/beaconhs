@@ -115,7 +115,7 @@ export function AppShell({
             <div className="hidden flex-1 justify-center md:flex">
               <GlobalSearch />
             </div>
-            <div className="ml-auto flex shrink-0 items-center gap-1.5 text-sm sm:gap-3 md:ml-0">
+            <div className="ms-auto flex shrink-0 items-center gap-1.5 text-sm sm:gap-3 md:ml-0">
               <GeneratedValue value={canUseAssistant ? <AssistantLauncher /> : null} />
               <GeneratedValue
                 value={

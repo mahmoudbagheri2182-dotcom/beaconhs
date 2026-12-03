@@ -71,7 +71,7 @@ export function LibraryTabs({
                 )}
               >
                 <GeneratedValue value={t} />
-                <span className="ml-1 tabular-nums opacity-60">
+                <span className="ms-1 tabular-nums opacity-60">
                   <GeneratedValue value={t === 'cards' ? cardCount : dashboardCount} />
                 </span>
               </Link>

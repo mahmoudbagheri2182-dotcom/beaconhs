@@ -42,7 +42,7 @@ export function TableToolbar({
         <div className="flex [scrollbar-width:none] items-center gap-2 overflow-x-auto [mask-image:linear-gradient(to_right,#000_calc(100%-1.5rem),transparent)] pr-6 *:shrink-0 sm:contents [&::-webkit-scrollbar]:hidden [&>.contents>*]:shrink-0">
           <GeneratedValue value={controls} />
           {trailing ? (
-            <div className="flex items-center gap-2 sm:ml-auto">
+            <div className="flex items-center gap-2 sm:ms-auto">
               <GeneratedValue value={trailing} />
             </div>
           ) : null}

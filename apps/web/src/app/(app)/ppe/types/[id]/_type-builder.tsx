@@ -302,7 +302,7 @@ function KindToggle({
                 )
               }
             />
-            <span className="ml-1.5 text-slate-400">
+            <span className="ms-1.5 text-slate-400">
               <GeneratedValue value={counts[k]} />
             </span>
           </button>

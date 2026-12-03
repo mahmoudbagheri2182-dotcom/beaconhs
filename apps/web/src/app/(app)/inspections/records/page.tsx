@@ -638,7 +638,7 @@ export default async function InspectionRecordsPage({
                                           <span className="text-slate-500">
                                             <GeneratedValue value={na} />
                                           </span>
-                                          <span className="ml-1 text-slate-400">
+                                          <span className="ms-1 text-slate-400">
                                             (<GeneratedValue value={criteriaTotal} />)
                                           </span>
                                         </span>

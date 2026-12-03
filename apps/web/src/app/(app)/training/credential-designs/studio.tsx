@@ -655,7 +655,7 @@ export function CredentialDesignStudio({
                     <GeneratedValue value={activeArtboard.height} />"
                   </div>
                 </div>
-                <div className="ml-auto flex items-center gap-1">
+                <div className="ms-auto flex items-center gap-1">
                   <Button
                     type="button"
                     variant="outline"
@@ -746,7 +746,7 @@ function DesignListPanel({
                   onClick={() => onOpen(output.id)}
                   aria-current={output.id === activeId}
                   className={cn(
-                    'flex w-full items-center gap-2.5 rounded-md border p-2.5 text-left transition-colors',
+                    'flex w-full items-center gap-2.5 rounded-md border p-2.5 text-start transition-colors',
                     output.id === activeId
                       ? 'border-teal-600 bg-teal-50/60 dark:border-teal-500 dark:bg-teal-950/40'
                       : 'border-slate-200 bg-white hover:border-teal-600 hover:bg-teal-50/40 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-teal-500 dark:hover:bg-teal-950/30',
@@ -918,7 +918,7 @@ function DesignSettingsPanel({
                 type="button"
                 onClick={() => onSelectArtboard(artboard.id)}
                 className={cn(
-                  'rounded-md border px-2 py-2 text-left text-xs',
+                  'rounded-md border px-2 py-2 text-start text-xs',
                   artboard.id === activeArtboard.id
                     ? 'border-teal-700 bg-teal-50 text-teal-900 dark:border-teal-500 dark:bg-teal-950/40 dark:text-teal-200'
                     : 'border-slate-200 bg-white text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300',

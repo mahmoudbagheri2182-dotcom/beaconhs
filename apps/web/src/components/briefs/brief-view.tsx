@@ -12,7 +12,7 @@ import { GeneratedText, GeneratedValue } from '@/i18n/generated'
 function Citations({ refs, evidence }: { refs: string[]; evidence: BriefEvidence }) {
   if (refs.length === 0) return null
   return (
-    <span className="ml-1 inline-flex flex-wrap gap-1 align-middle">
+    <span className="ms-1 inline-flex flex-wrap gap-1 align-middle">
       {refs.map((ref) => {
         const record = evidence.records.find((r) => r.ref === ref)
         return record ? (
@@ -110,7 +110,7 @@ export function BriefView({
                     className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300"
                   >
                     {item.label}
-                    {item.value ? <strong className="ml-1">{item.value}</strong> : null}
+                    {item.value ? <strong className="ms-1">{item.value}</strong> : null}
                   </span>
                 ))}
               </div>

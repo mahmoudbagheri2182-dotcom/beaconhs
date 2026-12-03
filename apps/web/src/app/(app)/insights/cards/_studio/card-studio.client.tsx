@@ -1178,7 +1178,7 @@ export function CardStudio({
               <GeneratedValue
                 value={
                   result ? (
-                    <span className="ml-auto">
+                    <span className="ms-auto">
                       <GeneratedValue value={result.rowCount} />{' '}
                       <GeneratedText id="m_19f38a950f87b6" />
                       <GeneratedValue

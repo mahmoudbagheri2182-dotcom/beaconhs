@@ -118,7 +118,7 @@ export function AppTypePicker() {
                   setSelected(t.kind)
                   setCanonicalKey(null)
                 }}
-                className={`group flex flex-col rounded-xl border p-4 text-left transition ${
+                className={`group flex flex-col rounded-xl border p-4 text-start transition ${
                   isSel
                     ? 'border-teal-500 bg-white shadow-md ring-1 ring-teal-500'
                     : 'border-slate-200 bg-white hover:border-slate-300 hover:shadow-sm'
@@ -158,7 +158,7 @@ export function AppTypePicker() {
                     setCanonicalKey(template.key)
                     setName(template.name)
                   }}
-                  className={`flex items-start gap-3 rounded-lg border p-3 text-left transition ${
+                  className={`flex items-start gap-3 rounded-lg border p-3 text-start transition ${
                     isSelected
                       ? 'border-teal-500 bg-white ring-1 ring-teal-500 dark:bg-slate-900'
                       : 'border-slate-200 bg-white hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900'

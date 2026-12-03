@@ -2240,7 +2240,7 @@ function FieldInput({
                   type="button"
                   aria-pressed={sel}
                   onClick={() => onChange(sel ? '' : o.value)}
-                  className={`ff-chip flex min-h-[48px] items-center gap-2.5 rounded-md border px-4 text-left text-sm font-medium ${
+                  className={`ff-chip flex min-h-[48px] items-center gap-2.5 rounded-md border px-4 text-start text-sm font-medium ${
                     sel
                       ? 'border-teal-500 bg-teal-50 text-teal-900 dark:border-teal-600 dark:bg-teal-950/40 dark:text-teal-100'
                       : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200'
@@ -2280,7 +2280,7 @@ function FieldInput({
                   onClick={() =>
                     onChange(sel ? arr.filter((v) => v !== o.value) : [...arr, o.value])
                   }
-                  className={`ff-chip flex min-h-[48px] w-full items-center gap-3 rounded-md border px-4 text-left text-sm font-medium ${
+                  className={`ff-chip flex min-h-[48px] w-full items-center gap-3 rounded-md border px-4 text-start text-sm font-medium ${
                     sel
                       ? 'border-teal-500 bg-teal-50 text-teal-900 dark:border-teal-600 dark:bg-teal-950/40 dark:text-teal-100'
                       : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200'
@@ -2771,7 +2771,7 @@ function TableField({
               <GeneratedValue
                 value={
                   rowMode === 'fixed' ? (
-                    <th className="border-b border-slate-200 px-2 py-1.5 text-left text-xs font-semibold text-slate-600 dark:border-slate-700 dark:text-slate-300" />
+                    <th className="border-b border-slate-200 px-2 py-1.5 text-start text-xs font-semibold text-slate-600 dark:border-slate-700 dark:text-slate-300" />
                   ) : null
                 }
               />
@@ -2779,7 +2779,7 @@ function TableField({
                 value={columns.map((c) => (
                   <th
                     key={c.key}
-                    className="border-b border-slate-200 px-2 py-1.5 text-left text-xs font-semibold text-slate-600 dark:border-slate-700 dark:text-slate-300"
+                    className="border-b border-slate-200 px-2 py-1.5 text-start text-xs font-semibold text-slate-600 dark:border-slate-700 dark:text-slate-300"
                   >
                     <GeneratedValue value={c.label || c.key} />
                   </th>
@@ -3504,13 +3504,13 @@ function DataTableInput({
               field: localizeText(field.label, locale, 'data table'),
             }),
           )}
-          className="h-9 pr-3 pl-8"
+          className="h-9 pr-3 ps-8"
         />
       </div>
       <div className="overflow-x-auto rounded border border-slate-200">
         <table className="w-full text-sm">
           <thead>
-            <tr className="border-b border-slate-200 bg-slate-50 text-left text-xs text-slate-500">
+            <tr className="border-b border-slate-200 bg-slate-50 text-start text-xs text-slate-500">
               <GeneratedValue
                 value={selectable !== 'none' ? <th className="w-8 px-2 py-1.5" /> : null}
               />
@@ -4359,7 +4359,7 @@ function AddressInput({ value, onChange }: { value: unknown; onChange: (v: unkno
                       <button
                         type="button"
                         onClick={() => choose(s)}
-                        className="block w-full px-2 py-1.5 text-left text-xs text-slate-600 hover:bg-slate-50"
+                        className="block w-full px-2 py-1.5 text-start text-xs text-slate-600 hover:bg-slate-50"
                       >
                         <GeneratedValue value={s.display_name} />
                       </button>
@@ -4543,7 +4543,7 @@ function SketchField({
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="block w-full overflow-hidden rounded-md border border-slate-200 bg-white text-left dark:border-slate-700 dark:bg-slate-900"
+          className="block w-full overflow-hidden rounded-md border border-slate-200 bg-white text-start dark:border-slate-700 dark:bg-slate-900"
         >
           <RawImage
             src={stored.url}

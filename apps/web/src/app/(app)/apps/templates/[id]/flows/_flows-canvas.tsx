@@ -1314,7 +1314,7 @@ export function FlowsCanvas({
                     <GeneratedValue
                       value={
                         canEdit ? (
-                          <div className="mt-3 grid grid-cols-1 gap-2 text-left sm:grid-cols-2">
+                          <div className="mt-3 grid grid-cols-1 gap-2 text-start sm:grid-cols-2">
                             <GeneratedValue
                               value={availableTemplates.map((t) => (
                                 <button
@@ -1423,7 +1423,7 @@ export function FlowsCanvas({
                 key={t.key}
                 type="button"
                 onClick={() => applyTemplate(t)}
-                className="block w-full rounded-lg border border-slate-200 bg-white p-3 text-left transition hover:border-teal-400 hover:bg-teal-50/40 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-teal-600 dark:hover:bg-teal-950/40"
+                className="block w-full rounded-lg border border-slate-200 bg-white p-3 text-start transition hover:border-teal-400 hover:bg-teal-50/40 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-teal-600 dark:hover:bg-teal-950/40"
               >
                 <div className="text-sm font-semibold text-slate-800 dark:text-slate-200">
                   <GeneratedValue value={t.label} />

@@ -70,7 +70,7 @@ export function RecordActionMenu({
           // popover keeps forms mounted through confirmation and save flows.
           if (event.target instanceof Element && event.target.closest('a[href]')) setOpen(false)
         }}
-        className="space-y-0.5 [&_a]:flex [&_a]:min-h-11 [&_a]:w-full [&_a]:items-center [&_a]:gap-2 [&_a]:rounded-md [&_a]:px-3 [&_a]:py-2 [&_a]:text-sm [&_a]:no-underline [&_a:hover]:bg-slate-100 dark:[&_a:hover]:bg-slate-800 [&_a>button]:min-h-0 [&_a>button]:p-0 [&_button]:flex [&_button]:h-auto [&_button]:min-h-11 [&_button]:w-full [&_button]:justify-start [&_button]:gap-2 [&_button]:rounded-md [&_button]:border-0 [&_button]:bg-transparent [&_button]:px-3 [&_button]:py-2 [&_button]:text-left [&_button]:text-sm [&_button]:font-normal [&_button]:shadow-none [&_button:hover]:bg-slate-100 dark:[&_button:hover]:bg-slate-800 [&_form]:m-0"
+        className="space-y-0.5 [&_a]:flex [&_a]:min-h-11 [&_a]:w-full [&_a]:items-center [&_a]:gap-2 [&_a]:rounded-md [&_a]:px-3 [&_a]:py-2 [&_a]:text-sm [&_a]:no-underline [&_a:hover]:bg-slate-100 dark:[&_a:hover]:bg-slate-800 [&_a>button]:min-h-0 [&_a>button]:p-0 [&_button]:flex [&_button]:h-auto [&_button]:min-h-11 [&_button]:w-full [&_button]:justify-start [&_button]:gap-2 [&_button]:rounded-md [&_button]:border-0 [&_button]:bg-transparent [&_button]:px-3 [&_button]:py-2 [&_button]:text-start [&_button]:text-sm [&_button]:font-normal [&_button]:shadow-none [&_button:hover]:bg-slate-100 dark:[&_button:hover]:bg-slate-800 [&_form]:m-0"
       >
         <div className="text-slate-700 dark:text-slate-200 [&_button]:text-slate-700 dark:[&_button]:text-slate-200 [&>div]:contents">
           {children}

@@ -373,7 +373,7 @@ function Option({
           onPick()
         }}
         className={cn(
-          'flex w-full items-center gap-2 rounded-lg px-2.5 py-1.5 text-left text-sm transition-colors',
+          'flex w-full items-center gap-2 rounded-lg px-2.5 py-1.5 text-start text-sm transition-colors',
           active
             ? 'bg-teal-50 text-teal-900 dark:bg-teal-500/15 dark:text-teal-200'
             : 'text-slate-700 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-700/60',

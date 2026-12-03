@@ -455,7 +455,7 @@ export default async function PlatformUserDetailPage({
                   <div className="overflow-x-auto">
                     <table className="w-full text-sm">
                       <thead>
-                        <tr className="border-b border-slate-200 text-left text-xs tracking-wide text-slate-500 uppercase dark:border-slate-800 dark:text-slate-400">
+                        <tr className="border-b border-slate-200 text-start text-xs tracking-wide text-slate-500 uppercase dark:border-slate-800 dark:text-slate-400">
                           <SortTh column="tenant" {...membershipSortProps}>
                             <GeneratedText id="m_1fd4a056042e4d" />
                           </SortTh>

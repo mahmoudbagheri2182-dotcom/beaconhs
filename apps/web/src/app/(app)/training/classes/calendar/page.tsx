@@ -460,7 +460,7 @@ export default async function TrainingClassesCalendarPage({
                 <GeneratedText id="m_18ab7c10f93054" />{' '}
                 <GeneratedValue value={monthLabel(year, month)} />.
               </span>
-              <Badge variant="outline" className="ml-auto">
+              <Badge variant="outline" className="ms-auto">
                 <GeneratedText id="m_1daba91d100651" />
               </Badge>
             </div>

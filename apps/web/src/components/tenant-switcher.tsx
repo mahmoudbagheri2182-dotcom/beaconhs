@@ -88,7 +88,7 @@ export function TenantSwitcher({
               <button
                 type="button"
                 onClick={() => pick(t.id)}
-                className="flex w-full items-center justify-between px-3 py-2 text-left text-sm hover:bg-slate-50 dark:hover:bg-slate-800/60"
+                className="flex w-full items-center justify-between px-3 py-2 text-start text-sm hover:bg-slate-50 dark:hover:bg-slate-800/60"
               >
                 <span className="flex flex-col">
                   <span className="font-medium text-slate-900 dark:text-slate-100">

@@ -179,7 +179,7 @@ export async function RecordEmails({
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
-                <tr className="border-b border-slate-200 text-left text-xs text-slate-500 dark:border-slate-700 dark:text-slate-400">
+                <tr className="border-b border-slate-200 text-start text-xs text-slate-500 dark:border-slate-700 dark:text-slate-400">
                   <th className="py-2 pr-3 font-medium">
                     <GeneratedValue value={t('Subject')} />
                   </th>

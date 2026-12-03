@@ -830,7 +830,7 @@ export default async function DocumentDetailPage({
             </span>
           </div>
         </div>
-        <div className="ml-auto flex shrink-0 items-center gap-2">
+        <div className="ms-auto flex shrink-0 items-center gap-2">
           <GeneratedValue
             value={
               publishedVersion ? (

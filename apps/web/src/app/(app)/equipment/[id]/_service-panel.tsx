@@ -130,7 +130,7 @@ export async function ServicePanel({
             />
           </div>
           <div className="overflow-x-auto">
-            <table className="w-full min-w-[650px] text-left text-sm">
+            <table className="w-full min-w-[650px] text-start text-sm">
               <thead>
                 <tr className="border-b text-xs text-slate-500">
                   <th className="px-3 py-2">

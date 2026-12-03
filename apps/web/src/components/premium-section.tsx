@@ -70,7 +70,7 @@ export function PremiumSection({
         <button
           type="button"
           onClick={() => setOpen((o) => !o)}
-          className="flex min-w-0 flex-1 items-center justify-between gap-3 text-left"
+          className="flex min-w-0 flex-1 items-center justify-between gap-3 text-start"
           aria-expanded={open}
         >
           <div className="min-w-0">

@@ -142,7 +142,7 @@ export function JournalRecordsTable({
       <div className="hidden overflow-x-auto rounded-lg border border-slate-200 bg-white sm:block dark:border-slate-800 dark:bg-slate-900">
         <table className="w-full text-sm">
           <thead>
-            <tr className="border-b border-slate-200 bg-slate-50/60 text-left text-xs tracking-wide text-slate-500 uppercase dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-400">
+            <tr className="border-b border-slate-200 bg-slate-50/60 text-start text-xs tracking-wide text-slate-500 uppercase dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-400">
               <SortTh column="reference" {...sortProps}>
                 <GeneratedText id="m_17dc61a19b605c" />
               </SortTh>

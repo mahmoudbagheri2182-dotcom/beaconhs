@@ -186,7 +186,7 @@ export default async function VerifyPage({ params }: { params: Promise<{ token: 
             <GeneratedValue value={result.credentialCode ? `${result.credentialCode} · ` : ''} />
             <GeneratedValue value={result.credentialName} />
           </p>
-          <dl className="mx-auto grid grid-cols-2 gap-2 pt-2 text-left text-sm">
+          <dl className="mx-auto grid grid-cols-2 gap-2 pt-2 text-start text-sm">
             <dt className="text-slate-500">
               <GeneratedText id="m_1bde7809334816" />
             </dt>

@@ -75,7 +75,7 @@ export function IntegrationCatalog({ items }: { items: CatalogItem[] }) {
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder={tGenerated('m_1a00545fb31f8a')}
-            className="pl-8"
+            className="ps-8"
             aria-label={tGenerated('m_0347ea10372c49')}
           />
         </div>

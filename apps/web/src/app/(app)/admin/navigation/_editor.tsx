@@ -395,7 +395,7 @@ function GroupCard({
         <Badge variant="secondary" className="text-[10px]">
           <GeneratedValue value={group.items.length} />
         </Badge>
-        <div className="ml-auto">
+        <div className="ms-auto">
           <IconBtn title={tGenerated('m_1c97c9724f36ef')} onClick={onRemoveGroup}>
             <Trash2 size={15} className="text-rose-500" />
           </IconBtn>

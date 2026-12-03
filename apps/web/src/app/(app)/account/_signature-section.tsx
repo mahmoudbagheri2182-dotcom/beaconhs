@@ -140,7 +140,7 @@ export function SignatureSection({
       <div className="flex items-center gap-2">
         <Button type="button" onClick={save} disabled={pending || !value}>
           <GeneratedValue
-            value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+            value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
           />
           <GeneratedText id="m_0e9ffb4d864c14" />
         </Button>

@@ -365,7 +365,7 @@ export function PdfViewer({
               }
             />
           </span>
-          <div className="ml-auto flex items-center gap-1">
+          <div className="ms-auto flex items-center gap-1">
             <button
               type="button"
               aria-label={tGenerated('m_00a262469a10eb')}

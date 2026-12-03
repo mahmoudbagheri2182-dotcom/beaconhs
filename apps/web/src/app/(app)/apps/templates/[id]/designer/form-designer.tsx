@@ -899,7 +899,7 @@ export function FormDesigner({
                       type="button"
                       onClick={openWorkflow}
                       title={tGenerated('m_037b62ee03b335')}
-                      className={`mb-3 block w-full rounded px-2 py-1 text-left text-xs font-semibold ${
+                      className={`mb-3 block w-full rounded px-2 py-1 text-start text-xs font-semibold ${
                         selection.kind === 'workflow'
                           ? 'bg-teal-50 text-teal-900 dark:bg-teal-950/40 dark:text-teal-200'
                           : 'text-slate-700 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-800'
@@ -962,7 +962,7 @@ export function FormDesigner({
             <GeneratedValue
               value={
                 surface === 'build' ? (
-                  <div className="ml-auto flex items-center gap-2">
+                  <div className="ms-auto flex items-center gap-2">
                     <span
                       className="hidden text-[10px] font-semibold tracking-wider text-slate-400 uppercase sm:block dark:text-slate-500"
                       title={tGenerated('m_0342c212db3a34')}
@@ -1156,7 +1156,7 @@ export function FormDesigner({
                                     <button
                                       type="button"
                                       onClick={() => selectSection(sec.id)}
-                                      className="flex-1 text-left"
+                                      className="flex-1 text-start"
                                     >
                                       <CardTitle className="text-base">
                                         <GeneratedValue
@@ -1509,7 +1509,7 @@ function FieldPaletteGroup({
                 }}
                 onDragEnd={onDragEnd}
                 onClick={() => onAdd(t)}
-                className="flex cursor-grab items-center gap-2 rounded border border-slate-200 px-2 py-1 text-left text-xs hover:border-teal-500 hover:bg-teal-50 active:cursor-grabbing dark:border-slate-700 dark:hover:border-teal-600 dark:hover:bg-teal-950/40"
+                className="flex cursor-grab items-center gap-2 rounded border border-slate-200 px-2 py-1 text-start text-xs hover:border-teal-500 hover:bg-teal-50 active:cursor-grabbing dark:border-slate-700 dark:hover:border-teal-600 dark:hover:bg-teal-950/40"
                 title={tGenerated('m_1b1fa20684f949')}
               >
                 <Icon size={12} />
@@ -1608,7 +1608,7 @@ function FieldRow({
       >
         <GripVertical size={14} />
       </button>
-      <button type="button" onClick={onSelect} className="flex flex-1 items-center gap-2 text-left">
+      <button type="button" onClick={onSelect} className="flex flex-1 items-center gap-2 text-start">
         <Icon size={14} />
         <span className="w-24 truncate text-xs text-slate-400 dark:text-slate-500">
           <GeneratedValue value={typeLabel} />
@@ -4107,7 +4107,7 @@ function Preview({
                                   <GeneratedValue
                                     value={
                                       f.showIf ? (
-                                        <Badge variant="outline" className="ml-1 text-[10px]">
+                                        <Badge variant="outline" className="ms-1 text-[10px]">
                                           <GeneratedText id="m_02529c1532db7a" />
                                         </Badge>
                                       ) : null

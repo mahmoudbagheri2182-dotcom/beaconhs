@@ -113,7 +113,7 @@ function NewBankDrawer({
           </Button>
           <Button type="button" onClick={submit} disabled={pending}>
             <GeneratedValue
-              value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedText id="m_0c650edf7eae2a" />
           </Button>

@@ -91,7 +91,7 @@ export function RoleMembersManager({
           value={
             !adding ? (
               <Button type="button" variant="outline" onClick={() => setAdding(true)}>
-                <UserPlus size={14} className="mr-1.5" />
+                <UserPlus size={14} className="me-1.5" />
                 <GeneratedText id="m_1971b97be8f90f" />
               </Button>
             ) : null
@@ -185,7 +185,7 @@ export function RoleMembersManager({
                   <GeneratedText id="m_112e2e8ecda428" />
                 </Button>
                 <Button type="submit" disabled={picked.length === 0}>
-                  <Plus size={14} className="mr-1.5" />
+                  <Plus size={14} className="me-1.5" />
                   <GeneratedText id="m_16c8592e5020a4" />{' '}
                   <GeneratedValue value={picked.length || ''} />{' '}
                   <GeneratedText id="m_1eccfcf56d888c" />

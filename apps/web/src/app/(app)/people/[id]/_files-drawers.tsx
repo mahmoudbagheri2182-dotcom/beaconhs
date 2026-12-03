@@ -127,7 +127,7 @@ function UploadFileDrawer({
           </Button>
           <Button type="button" onClick={submit} disabled={pending || !uploaded}>
             <GeneratedValue
-              value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedText id="m_1290fc0a8f85ce" />
           </Button>

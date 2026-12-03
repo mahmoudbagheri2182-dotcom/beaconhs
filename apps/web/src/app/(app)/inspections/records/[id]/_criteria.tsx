@@ -250,7 +250,7 @@ export function CriterionCard({
       <div className="flex items-start justify-between gap-2.5">
         <div className="min-w-0 flex-1">
           <p className="text-sm leading-snug text-slate-900 dark:text-slate-100">
-            <span className="mr-1.5 align-baseline text-xs font-normal text-slate-400 tabular-nums dark:text-slate-500">
+            <span className="me-1.5 align-baseline text-xs font-normal text-slate-400 tabular-nums dark:text-slate-500">
               <GeneratedValue value={index + 1} />.
             </span>
             <span className="font-medium">

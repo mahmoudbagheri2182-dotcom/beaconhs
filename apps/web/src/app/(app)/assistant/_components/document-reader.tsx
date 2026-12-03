@@ -459,7 +459,7 @@ export function DocumentPreviewCard({
         </a>
       </div>
 
-      <button type="button" onClick={open} className="group block w-full cursor-pointer text-left">
+      <button type="button" onClick={open} className="group block w-full cursor-pointer text-start">
         {/* Page-preview thumbnail on a white "paper" surface, clipped + faded. */}
         <div className="relative max-h-52 overflow-hidden border-t border-slate-100 bg-white px-6 pt-6 dark:border-slate-800">
           <GeneratedValue

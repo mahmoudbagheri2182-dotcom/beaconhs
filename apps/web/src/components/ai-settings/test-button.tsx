@@ -22,9 +22,9 @@ export function AiTestButton({ scope }: { scope: 'tenant' | 'platform' }) {
         <GeneratedValue
           value={
             pending ? (
-              <Loader2 size={14} className="mr-1.5 animate-spin" />
+              <Loader2 size={14} className="me-1.5 animate-spin" />
             ) : (
-              <Zap size={14} className="mr-1.5" />
+              <Zap size={14} className="me-1.5" />
             )
           }
         />

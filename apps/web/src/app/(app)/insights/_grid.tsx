@@ -306,7 +306,7 @@ function Palette({
                             type="button"
                             onClick={() => onAdd(w)}
                             disabled={added}
-                            className={`flex w-full items-start justify-between gap-2 rounded-lg border border-transparent px-2 py-1.5 text-left transition ${
+                            className={`flex w-full items-start justify-between gap-2 rounded-lg border border-transparent px-2 py-1.5 text-start transition ${
                               added
                                 ? 'cursor-not-allowed bg-slate-50 text-slate-400 dark:bg-slate-800/50'
                                 : 'hover:border-teal-200 hover:bg-teal-50/50 dark:hover:border-teal-500/30 dark:hover:bg-teal-500/5'

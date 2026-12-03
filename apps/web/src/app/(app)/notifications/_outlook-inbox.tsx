@@ -132,7 +132,7 @@ function CountPill({ value, active }: { value: number; active?: boolean }) {
   return (
     <span
       className={cn(
-        'ml-auto inline-flex min-w-5 items-center justify-center rounded-full px-1.5 text-[11px] font-semibold tabular-nums',
+        'ms-auto inline-flex min-w-5 items-center justify-center rounded-full px-1.5 text-[11px] font-semibold tabular-nums',
         active
           ? 'bg-teal-600 text-white dark:bg-teal-500'
           : 'bg-slate-200 text-slate-600 dark:bg-slate-700 dark:text-slate-200',
@@ -173,7 +173,7 @@ function FolderButton({
       >
         <GeneratedValue value={icon} />
       </span>
-      <span className="min-w-0 flex-1 truncate text-left">
+      <span className="min-w-0 flex-1 truncate text-start">
         <GeneratedValue value={label} />
       </span>
       <CountPill value={count} active={active} />
@@ -383,7 +383,7 @@ function MessageRow({
           </span>
           <time
             suppressHydrationWarning
-            className="ml-auto shrink-0 text-[11px] whitespace-nowrap text-slate-400 group-hover:opacity-0 dark:text-slate-500"
+            className="ms-auto shrink-0 text-[11px] whitespace-nowrap text-slate-400 group-hover:opacity-0 dark:text-slate-500"
           >
             <GeneratedValue value={relativeTime(item.occurredAt)} />
           </time>
@@ -481,7 +481,7 @@ function TodoRow({ todo, onOpen }: { todo: TodoItem; onOpen: () => void }) {
     <button
       type="button"
       onClick={onOpen}
-      className="group flex w-full cursor-pointer items-center gap-3 border-b border-slate-100 px-3 py-2.5 text-left transition-colors hover:bg-slate-50 sm:px-4 dark:border-slate-800/70 dark:hover:bg-slate-800/40"
+      className="group flex w-full cursor-pointer items-center gap-3 border-b border-slate-100 px-3 py-2.5 text-start transition-colors hover:bg-slate-50 sm:px-4 dark:border-slate-800/70 dark:hover:bg-slate-800/40"
     >
       <span
         className={cn('flex h-9 w-9 shrink-0 items-center justify-center rounded-full', meta.bg)}
@@ -498,7 +498,7 @@ function TodoRow({ todo, onOpen }: { todo: TodoItem; onOpen: () => void }) {
               todo.dueOn ? (
                 <span
                   className={cn(
-                    'ml-auto shrink-0 text-[11px] whitespace-nowrap',
+                    'ms-auto shrink-0 text-[11px] whitespace-nowrap',
                     overdue ? 'font-medium text-rose-600 dark:text-rose-400' : 'text-slate-400',
                   )}
                 >
@@ -575,7 +575,7 @@ function ReadingPane({
               type="button"
               onClick={onClose}
               aria-label={tGenerated('m_1a7cefe5a9894e')}
-              className="mr-1 -ml-1 rounded-md p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900 lg:hidden dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-100"
+              className="mr-1 -ms-1 rounded-md p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900 lg:hidden dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-100"
             >
               <ChevronLeft size={20} />
             </button>
@@ -615,7 +615,7 @@ function ReadingPane({
           item.linkPath ? (
             <Button
               size="sm"
-              className="ml-auto"
+              className="ms-auto"
               onClick={() => router.push(item.linkPath as never)}
             >
               <GeneratedText id="m_107ab58c3c38bc" /> <ArrowUpRight size={14} />
@@ -991,7 +991,7 @@ export function OutlookInbox({
               type="button"
               onClick={() => setFoldersOpen(true)}
               aria-label={tGenerated('m_1f749e388d1d74')}
-              className="-ml-1 rounded-md p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900 lg:hidden dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-100"
+              className="-ms-1 rounded-md p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900 lg:hidden dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-100"
             >
               <Menu size={20} />
             </button>
@@ -1055,7 +1055,7 @@ export function OutlookInbox({
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder={tGenerated('m_1802352368be09')}
-                className="h-9 w-full rounded-lg border border-slate-200 bg-slate-50 pr-8 pl-8 text-base text-slate-900 transition-colors outline-none placeholder:text-slate-400 focus:border-teal-400 focus:bg-white focus:ring-2 focus:ring-teal-500/20 sm:text-sm dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:focus:bg-slate-800"
+                className="h-9 w-full rounded-lg border border-slate-200 bg-slate-50 pr-8 ps-8 text-base text-slate-900 transition-colors outline-none placeholder:text-slate-400 focus:border-teal-400 focus:bg-white focus:ring-2 focus:ring-teal-500/20 sm:text-sm dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:focus:bg-slate-800"
               />
               <GeneratedValue
                 value={

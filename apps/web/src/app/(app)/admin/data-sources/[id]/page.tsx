@@ -606,7 +606,7 @@ export default async function DataSourceDetailPage({
                                     <div className="overflow-x-auto">
                                       <table className="w-full text-sm">
                                         <thead>
-                                          <tr className="border-b border-slate-200 text-left text-xs tracking-wide text-slate-400 uppercase dark:border-slate-800">
+                                          <tr className="border-b border-slate-200 text-start text-xs tracking-wide text-slate-400 uppercase dark:border-slate-800">
                                             <GeneratedValue
                                               value={cols.map((c) => (
                                                 <th key={c.key} className="px-2 py-1.5 font-medium">
@@ -726,7 +726,7 @@ export default async function DataSourceDetailPage({
                                                     </Link>
                                                     <form
                                                       action={deleteRow}
-                                                      className="ml-1 inline"
+                                                      className="ms-1 inline"
                                                     >
                                                       <input
                                                         type="hidden"
@@ -957,10 +957,10 @@ export default async function DataSourceDetailPage({
                                 <span className="font-medium text-slate-800 dark:text-slate-200">
                                   <GeneratedValue value={c.label} />
                                 </span>
-                                <code className="ml-1.5 font-mono text-[11px] text-slate-400">
+                                <code className="ms-1.5 font-mono text-[11px] text-slate-400">
                                   {c.key}
                                 </code>
-                                <Badge variant="outline" className="ml-1.5 text-[10px]">
+                                <Badge variant="outline" className="ms-1.5 text-[10px]">
                                   <GeneratedValue value={c.type} />
                                 </Badge>
                               </span>

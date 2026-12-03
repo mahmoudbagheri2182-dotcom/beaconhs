@@ -69,7 +69,7 @@ export function TemplateBuilderSidebar({ editor }: { editor: Editor | null }) {
         </button>
         <button
           type="button"
-          className="ml-auto rounded border px-2 py-1 text-xs disabled:opacity-40"
+          className="ms-auto rounded border px-2 py-1 text-xs disabled:opacity-40"
           disabled={!parent}
           onClick={() => parent && editor?.select(parent)}
         >

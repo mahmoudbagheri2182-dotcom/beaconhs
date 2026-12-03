@@ -736,7 +736,7 @@ function Section({
           </p>
         </div>
       </div>
-      <div className="pl-8">
+      <div className="ps-8">
         <GeneratedValue value={children} />
       </div>
     </section>

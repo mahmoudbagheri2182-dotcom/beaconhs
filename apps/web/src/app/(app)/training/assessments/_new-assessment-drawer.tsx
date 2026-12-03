@@ -108,7 +108,7 @@ export function NewTrainingAssessmentDrawer({
                   disabled={pending}
                   onClick={() => create(type.id)}
                   className={cn(
-                    'group flex w-full items-start gap-3 rounded-lg border border-slate-200 bg-white p-3 text-left transition hover:border-teal-400 hover:shadow-sm disabled:opacity-60 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-teal-700',
+                    'group flex w-full items-start gap-3 rounded-lg border border-slate-200 bg-white p-3 text-start transition hover:border-teal-400 hover:shadow-sm disabled:opacity-60 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-teal-700',
                     isPending && 'border-teal-500 ring-2 ring-teal-500/30',
                   )}
                 >

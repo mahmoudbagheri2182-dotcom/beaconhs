@@ -18,7 +18,7 @@ export function CompleteSchedule({ id }: { id: string }) {
       </Button>
       {open ? (
         <form
-          className="mt-2 space-y-2 rounded border p-3 text-left"
+          className="mt-2 space-y-2 rounded border p-3 text-start"
           action={(form) =>
             start(async () => {
               try {

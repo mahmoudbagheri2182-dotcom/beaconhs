@@ -102,9 +102,9 @@ export function NewWorkOrderDrawer({
             <GeneratedValue
               value={
                 pending ? (
-                  <Loader2 size={14} className="mr-1.5 animate-spin" />
+                  <Loader2 size={14} className="me-1.5 animate-spin" />
                 ) : (
-                  <Wrench size={14} className="mr-1.5" />
+                  <Wrench size={14} className="me-1.5" />
                 )
               }
             />

@@ -380,7 +380,7 @@ export function JournalEditor({
                         key={a.mode}
                         type="button"
                         onClick={() => runAI(a.mode)}
-                        className="flex w-full flex-col items-start px-3 py-1.5 text-left transition-colors hover:bg-teal-50 dark:hover:bg-teal-500/15"
+                        className="flex w-full flex-col items-start px-3 py-1.5 text-start transition-colors hover:bg-teal-50 dark:hover:bg-teal-500/15"
                       >
                         <span className="text-sm font-medium text-slate-800 dark:text-slate-200">
                           <GeneratedValue value={a.label} />
@@ -398,12 +398,12 @@ export function JournalEditor({
         </div>
 
         <VoiceButton
-          className="ml-1 h-7 w-7"
+          className="ms-1 h-7 w-7"
           disabled={!editable}
           onText={(t) => editor.chain().focus().insertContent(t).run()}
         />
 
-        <div className="ml-auto flex items-center gap-0.5 pr-1">
+        <div className="ms-auto flex items-center gap-0.5 pr-1">
           <span className="mr-1 hidden text-[11px] text-slate-400 tabular-nums sm:inline dark:text-slate-500">
             <GeneratedValue value={words} /> <GeneratedText id="m_1e7760844c5b22" />
           </span>

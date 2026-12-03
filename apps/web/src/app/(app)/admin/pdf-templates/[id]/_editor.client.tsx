@@ -238,7 +238,7 @@ export function PdfTemplateEditor({
           </button>
         </div>
 
-        <div className="ml-auto flex items-center gap-1.5">
+        <div className="ms-auto flex items-center gap-1.5">
           <Select
             value={paperSize}
             onChange={(e) => setPaperSize(e.target.value as PaperSize)}
@@ -323,7 +323,7 @@ export function PdfTemplateEditor({
                   <Button
                     variant="outline"
                     size="sm"
-                    className="ml-auto"
+                    className="ms-auto"
                     onClick={() => setSourceDraft((html) => formatTemplateHtml(html))}
                     title={tGeneratedValue('Lay the HTML out one block per line')}
                   >

@@ -182,7 +182,7 @@ function SpawnCAPADrawer({
           </Button>
           <Button type="button" onClick={submit} disabled={pending || !title.trim()}>
             <GeneratedValue
-              value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedText id="m_07b71156553d0b" />
           </Button>
@@ -339,7 +339,7 @@ function SpawnIncidentDrawer({
           </Button>
           <Button type="button" onClick={submit} disabled={pending || !title.trim()}>
             <GeneratedValue
-              value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedText id="m_0b7f374a64e552" />
           </Button>

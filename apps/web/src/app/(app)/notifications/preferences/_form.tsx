@@ -75,7 +75,7 @@ export function PreferencesForm({ initial }: { initial: Cell[] }) {
     <div className="space-y-4">
       <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <table className="w-full text-sm">
-          <thead className="bg-slate-50 text-left text-xs tracking-wider text-slate-500 uppercase dark:bg-slate-800 dark:text-slate-400">
+          <thead className="bg-slate-50 text-start text-xs tracking-wider text-slate-500 uppercase dark:bg-slate-800 dark:text-slate-400">
             <tr>
               <th className="px-4 py-3 font-medium">
                 <GeneratedText id="m_108b41637f364f" />
@@ -141,9 +141,9 @@ export function PreferencesForm({ initial }: { initial: Cell[] }) {
           <GeneratedValue
             value={
               pending ? (
-                <Loader2 size={14} className="mr-1.5 animate-spin" />
+                <Loader2 size={14} className="me-1.5 animate-spin" />
               ) : (
-                <Save size={14} className="mr-1.5" />
+                <Save size={14} className="me-1.5" />
               )
             }
           />

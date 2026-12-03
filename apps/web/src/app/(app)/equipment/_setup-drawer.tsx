@@ -307,7 +307,7 @@ function EquipmentSetupForm({
                     change({ ...value, categoryId: c.id })
                   }}
                   className={cn(
-                    'relative flex min-h-32 flex-col items-start gap-3 rounded-xl border-2 p-4 text-left transition-colors focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:outline-none',
+                    'relative flex min-h-32 flex-col items-start gap-3 rounded-xl border-2 p-4 text-start transition-colors focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:outline-none',
                     value.categoryId === c.id
                       ? 'border-teal-600 bg-teal-50 dark:bg-teal-950/40'
                       : 'border-slate-200 bg-white hover:border-teal-400 dark:border-slate-700 dark:bg-slate-900',
@@ -1003,7 +1003,7 @@ function Choice({
             aria-pressed={value === v}
             onClick={() => onChange(v)}
             className={cn(
-              'rounded-lg border-2 px-4 py-4 text-left text-sm font-medium',
+              'rounded-lg border-2 px-4 py-4 text-start text-sm font-medium',
               value === v
                 ? 'border-teal-600 bg-teal-50 dark:bg-teal-950/40'
                 : 'border-slate-200 dark:border-slate-700',

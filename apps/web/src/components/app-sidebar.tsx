@@ -64,7 +64,7 @@ export function AppSidebar({
           title={tGeneratedValue(collapsed ? t('expandSidebar') : t('collapseSidebar'))}
           className={cn(
             'grid h-8 w-8 place-items-center rounded-md text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-700 dark:text-slate-500 dark:hover:bg-slate-800 dark:hover:text-slate-200',
-            collapsed ? '' : 'ml-auto',
+            collapsed ? '' : 'ms-auto',
           )}
         >
           <GeneratedValue

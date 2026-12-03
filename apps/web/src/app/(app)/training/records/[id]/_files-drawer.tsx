@@ -93,7 +93,7 @@ export function TrainingRecordFilesDrawer({
           </Button>
           <Button type="button" disabled={pending || !uploaded} onClick={submit}>
             <GeneratedValue
-              value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedText id="m_03cb1d648a3cb1" />
           </Button>

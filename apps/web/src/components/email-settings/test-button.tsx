@@ -47,9 +47,9 @@ export function EmailTestButton({
           <GeneratedValue
             value={
               pending ? (
-                <Loader2 size={14} className="mr-1.5 animate-spin" />
+                <Loader2 size={14} className="me-1.5 animate-spin" />
               ) : (
-                <Send size={14} className="mr-1.5" />
+                <Send size={14} className="me-1.5" />
               )
             }
           />

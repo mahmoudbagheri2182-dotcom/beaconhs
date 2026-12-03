@@ -346,7 +346,7 @@ function EscalationEditor({
                 type="button"
                 aria-label={tGenerated('m_0d04f0ad8eba98')}
                 onClick={() => onChange(value.filter((_, idx) => idx !== i))}
-                className="ml-auto rounded p-1 text-slate-400 hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/40 dark:hover:text-rose-300"
+                className="ms-auto rounded p-1 text-slate-400 hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/40 dark:hover:text-rose-300"
               >
                 <X size={14} />
               </button>

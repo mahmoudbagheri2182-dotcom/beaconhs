@@ -91,7 +91,7 @@ export function PermissionMatrix({
                   <GeneratedValue
                     value={
                       groupSome ? (
-                        <span className="ml-1.5 text-xs font-normal text-slate-400">
+                        <span className="ms-1.5 text-xs font-normal text-slate-400">
                           <GeneratedText id="m_17523399d3da62" />
                         </span>
                       ) : null

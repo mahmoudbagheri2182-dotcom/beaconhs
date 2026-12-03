@@ -32,7 +32,7 @@ export function Section({
         <button
           type="button"
           onClick={() => setOpen((o) => !o)}
-          className="flex min-w-0 flex-1 items-center gap-3 px-5 py-3 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60"
+          className="flex min-w-0 flex-1 items-center gap-3 px-5 py-3 text-start hover:bg-slate-50 dark:hover:bg-slate-800/60"
           aria-expanded={open}
         >
           <div className="min-w-0">

@@ -122,7 +122,7 @@ export function EventDrawer({
           </Button>
           <Button type="button" onClick={submit} disabled={pending}>
             <GeneratedValue
-              value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedValue
               value={
@@ -262,7 +262,7 @@ export function FactorDrawer({
           </Button>
           <Button type="button" onClick={submit} disabled={pending}>
             <GeneratedValue
-              value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedValue
               value={
@@ -411,7 +411,7 @@ export function WhyDrawer({
           </Button>
           <Button type="button" onClick={submit} disabled={pending}>
             <GeneratedValue
-              value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedValue
               value={
@@ -571,7 +571,7 @@ export function PrevStepDrawer({
           </Button>
           <Button type="button" onClick={submit} disabled={pending}>
             <GeneratedValue
-              value={pending ? <Loader2 size={14} className="mr-1.5 animate-spin" /> : null}
+              value={pending ? <Loader2 size={14} className="me-1.5 animate-spin" /> : null}
             />
             <GeneratedValue
               value={

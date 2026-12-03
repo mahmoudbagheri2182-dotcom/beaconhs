@@ -496,7 +496,7 @@ export function AssistantApp({
             maxLength={AI_CONVERSATION_SEARCH_MAX_CHARS}
             onChange={(event) => setChatQuery(event.target.value)}
             placeholder={tGenerated('m_03cecc785a74e2')}
-            className="h-9 w-full rounded-md border border-slate-200 bg-white pr-8 pl-8 text-sm text-slate-900 outline-none placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+            className="h-9 w-full rounded-md border border-slate-200 bg-white pr-8 ps-8 text-sm text-slate-900 outline-none placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
           />
           <GeneratedValue
             value={
@@ -626,14 +626,14 @@ export function AssistantApp({
             <GeneratedValue
               value={
                 readOnly ? (
-                  <span className="ml-auto rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+                  <span className="ms-auto rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-500 dark:bg-slate-800 dark:text-slate-400">
                     <GeneratedText id="m_1d2245738b5569" />
                   </span>
                 ) : currentId ? (
                   <button
                     type="button"
                     onClick={() => setShareFor(currentId)}
-                    className="ml-auto inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-xs font-medium text-slate-500 hover:bg-slate-100 hover:text-slate-700 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+                    className="ms-auto inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-xs font-medium text-slate-500 hover:bg-slate-100 hover:text-slate-700 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200"
                   >
                     <Share2 className="h-3.5 w-3.5" />
                     <GeneratedText id="m_1595bc8cd3bb88" />
@@ -851,7 +851,7 @@ function Welcome({ onPick, canSend }: { onPick: (t: string) => void; canSend: bo
                     key={s}
                     type="button"
                     onClick={() => onPick(s)}
-                    className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-left text-sm text-slate-600 shadow-sm transition-colors hover:border-teal-300 hover:bg-teal-50/40 hover:text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-teal-800 dark:hover:bg-teal-950/30 dark:hover:text-slate-100"
+                    className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-start text-sm text-slate-600 shadow-sm transition-colors hover:border-teal-300 hover:bg-teal-50/40 hover:text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-teal-800 dark:hover:bg-teal-950/30 dark:hover:text-slate-100"
                   >
                     <GeneratedValue value={s} />
                   </button>
@@ -1056,7 +1056,7 @@ function MenuItem({
       type="button"
       onClick={onClick}
       className={cn(
-        'flex w-full items-center gap-2 px-3 py-1.5 text-left text-sm',
+        'flex w-full items-center gap-2 px-3 py-1.5 text-start text-sm',
         destructive
           ? 'text-red-600 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-950/40'
           : 'text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800',

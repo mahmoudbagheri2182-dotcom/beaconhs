@@ -283,7 +283,7 @@ function ListColumn({
                         <GeneratedValue
                           value={
                             c.employeeNo ? (
-                              <span className="ml-1 text-slate-400 dark:text-slate-500">
+                              <span className="ms-1 text-slate-400 dark:text-slate-500">
                                 · <GeneratedValue value={c.employeeNo} />
                               </span>
                             ) : null
@@ -292,7 +292,7 @@ function ListColumn({
                         <GeneratedValue
                           value={
                             c.status && c.status !== 'active' ? (
-                              <span className="ml-1 text-amber-600 dark:text-amber-400">
+                              <span className="ms-1 text-amber-600 dark:text-amber-400">
                                 (<GeneratedValue value={c.status} />)
                               </span>
                             ) : null

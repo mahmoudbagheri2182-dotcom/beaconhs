@@ -185,7 +185,7 @@ export function EmailTemplateEditor({
             ) : null
           }
         />
-        <div className="ml-auto flex items-center gap-2">
+        <div className="ms-auto flex items-center gap-2">
           <Input
             value={testTo}
             onChange={(e) => setTestTo(e.target.value)}
