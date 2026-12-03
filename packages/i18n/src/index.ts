@@ -1,4 +1,4 @@
-export const SUPPORTED_LOCALES = ['en', 'fr', 'es'] as const
+export const SUPPORTED_LOCALES = ['en', 'fr', 'es', 'fa'] as const
 
 export type AppLocale = (typeof SUPPORTED_LOCALES)[number]
 
@@ -8,6 +8,7 @@ export const LOCALE_OPTIONS = [
   { value: 'en', label: 'English', nativeLabel: 'English' },
   { value: 'fr', label: 'French', nativeLabel: 'Français' },
   { value: 'es', label: 'Spanish', nativeLabel: 'Español' },
+  { value: 'fa', label: 'Persian', nativeLabel: 'فارسی' },
 ] as const satisfies readonly {
   value: AppLocale
   label: string

@@ -2,6 +2,7 @@ import type { AppLocale } from './index'
 import en from './messages/en.json'
 import es from './messages/es.json'
 import fr from './messages/fr.json'
+import fa from './messages/fa.json'
 import { systemMessageKey } from './system-key'
 
 export { systemMessageKey } from './system-key'
@@ -9,7 +10,7 @@ export { systemMessageKey } from './system-key'
 export type AppMessages = typeof en
 type SystemMessageValues = Readonly<Record<string, unknown>>
 
-const messagesByLocale = { en, es, fr } as const
+const messagesByLocale = { en, es, fr, fa } as const
 
 export function getAppMessages(locale: AppLocale): AppMessages {
   return messagesByLocale[locale] as AppMessages

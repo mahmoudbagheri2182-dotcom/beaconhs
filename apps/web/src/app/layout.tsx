@@ -60,7 +60,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   ])
   const nonce = headerStore.get('x-nonce') ?? undefined
   return (
-    <html lang={locale} className="h-full" suppressHydrationWarning>
+    <html lang={locale} dir={locale === 'fa' ? 'rtl' : 'ltr'} className="h-full" suppressHydrationWarning>
       <head>
         <link rel="manifest" href="/manifest.webmanifest" crossOrigin="use-credentials" />
         <script

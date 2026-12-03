@@ -377,3 +377,9 @@ html[data-beacon-splash='skip'] [data-boot-splash] {
   background-color: var(--color-slate-800);
   color: var(--color-slate-100);
 }
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap');
+
+html[lang='fa'] body {
+  font-family: 'Vazirmatn', sans-serif;
+}
